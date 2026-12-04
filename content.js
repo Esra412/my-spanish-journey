@@ -7,6 +7,479 @@ window.JOURNEY_CONTENT = {
   },
   posts: [
     {
+      slug: "rest-recovery-meeting-and-evening-walk", date: "2026-11-16", category: "Daily Life", location: "Móra d’Ebre",
+      title: { en: "Recovery after the weekend and a meeting with Emilio", fi: "Palautumista viikonlopusta, palaverin sopimista ja iltalenkki", tr: "Hafta sonundan sonraki dinlenme, toplantı planlama ve akşam yürüyüşü" },
+      summary: {
+        en: "After the energetic weekend and visit to Rasquera, we arranged a meeting with Emilio and took a brisk evening walk.",
+        fi: "Vauhdikkaan viikonlopun ja unohtumattoman Rasqueran vierailun jälkeen sovimme palaverin ja kävimme iltalenkillä.",
+        tr: "Heyecanlı hafta sonu ve unutulmaz Rasquera ziyaretinden sonra bir toplantı ayarladık ve canlı bir akşam yürüyüşüne çıktık."
+      },
+      paragraphs: {
+        en: [
+          "Monday was a fairly calm recovery day after the lively weekend and our memorable visit to Rasquera.",
+          "Regarding work, I messaged the girls to ask Emilia for an update on the project. The Pull Request I had submitted had still not been approved or received any feedback. Fortunately, we managed to arrange a meeting with Emilia for 11:00 the following morning so we could discuss the situation properly and move forward with the work.",
+          "In the evening, we went for a brisk walk with the girls and took in some fresh air."
+        ],
+        fi: [
+          "Maanantai oli minulle jälleen hieman rauhallisempi palautumispäivä vauhdikkaan viikonlopun ja unohtumattoman Rasqueran vierailun jälkeen.",
+          "Työasioiden osalta laitoimme tyttöjen kanssa viestiä Emiliolle varmistaaksemme projektin tilanteen, sillä aiemmin tekemääni Pull Requestia ei ollut vieläkään hyväksytty eikä siitä ollut tullut palautetta.",
+          "Saimme onneksi sovittua ja varattua hänen kanssaan yhteisen tapaamisajan heti huomisen aamupäivälle kello 11.00, jotta pääsemme käymään tilanteen kunnolla läpi ja etenemään taas töissä.",
+          "Illalla kävimme vielä tyttöjen kanssa reippaalla lenkillä haukkaamassa raitista ilmaa."
+        ],
+        tr: [
+          "Pazartesi, canlı hafta sonu ve unutulmaz Rasquera ziyaretinden sonra benim için nispeten sakin bir toparlanma günü oldu.",
+          "İş konusunda kızlarla birlikte Emilio’ya proje durumunu öğrenmek için mesaj gönderdik. Daha önce açtığım Pull Request hâlâ onaylanmamış ve geri bildirim gelmemişti.",
+          "Neyse ki ertesi sabah saat 11.00 için onunla ortak bir toplantı ayarlamayı başardık; böylece durumu görüşüp tekrar işlere devam edebilecektik.",
+          "Akşam kızlarla birlikte temiz hava almak için canlı bir yürüyüşe çıktık."
+        ]
+      },
+      tags: ["daily life", "rest"], imageAlt: { en: "Illustrated placeholder for a recovery day and evening walk", fi: "Kuvituksellinen paikkamerkki palautumispäivästä ja iltalenkistä", tr: "Dinlenme günü ve akşam yürüyüşü için temsili çizim" }
+    },
+    {
+      slug: "coding-surprise-and-miravet-evening-trip", date: "2026-11-17", category: "Experiences", location: "Móra d’Ebre · Miravet",
+      title: { en: "A Surprise at Work and an Evening in Historic Miravet", fi: "Yllätyskäänne koodauksessa ja iltaretki historialliseen Miravetiin", tr: "Kodlamada sürpriz bir gelişme ve tarihi Miravet'te akşam gezisi" },
+      summary: {
+        en: "We discovered that Pere's code was already on a separate project base and began rebuilding Task 4 from the correct base before visiting Miravet.",
+        fi: "Selvisi, että Peren koodit olivat jo olemassa erillisessä projektipohjassa, ja aloitimme tehtävän 4 selvittämisen oikealta pohjalta ennen iltaretkeä Miravetissa.",
+        tr: "Pere'nin kodlarının proje içinde ayrı bir temelde bulunduğunu öğrendik ve Miravet gezisinden önce 4. göreve doğru temelden başlamak için çalışmaya başladık."
+      },
+      paragraphs: {
+        en: [
+          "Tuesday began early because the apartment had its weekly cleaning day. We went to our usual Free Mán coffee shop, had coffee and bought food for the day before returning to the tidy apartment.",
+          "At 11:00, we joined the remote meeting with Emilio and Pere. We discussed the progress of the project, and I was surprised to learn that I had to start Task 4 almost from the beginning.",
+          "Although I had written all the code myself from scratch, Pere's code already existed in the background and changes should have been built on top of it. His files were missing from our repository, which explained the confusion.",
+          "We resolved the situation thoroughly and began investigating Pere's code so we could start cleanly from the correct base the next day.",
+          "After work, we ate out and met our local friend Iqrash and his cousin Usman. They took us to several cultural sites and to Iqrash's childhood village, beautiful Miravet.",
+          "We visited Miravet Cemetery, which sits high on the rocky slope beside the magnificent Miravet Castle. Historically, the castle is one of Catalonia's most important medieval Templar fortresses, and its dramatic walls rise directly above the Ebro River.",
+          "The old cemetery below the castle walls offered peaceful, spectacular views over the river valley and the old village's whitewashed houses.",
+          "After the tour, we returned home to Móra d’Ebre and ended the eventful day in good spirits."
+        ],
+        fi: [
+          "Päivä alkoi taas aikaisin, sillä asunnollamme oli viikoittainen siivouspäivä. Lähdimme hyvissä ajoin pois jaloista tuttuun vakiokahvilaamme Free Maniin.",
+          "Kahvihetken jälkeen kävimme kaupassa ostamassa päivän ruoat ja palasimme takaisin siistiin kotiin.",
+          "Kello 11.00 liityimme tyttöjen kanssa odotettuun etäpalaveriin työnohjaajamme Emilion sekä projektissa mukana olevan toisen työntekijän, Peren, kanssa.",
+          "Kävimme läpi projektin etenemistä, ja minua odotti palaverissa melkoinen yllätys: minun täytyisi lyhyesti sanottuna aloittaa koko #4-tehtävä alusta!",
+          "Olin tähän asti kirjoittanut kaikki koodit kokonaan itse puhtaalta pöydältä, mutta selvisi, että taustalla oli jo valmiina Peren kirjoittamat koodit, joiden päälle muutokset olisi pitänyt rakentaa.",
+          "Meidän käyttämästämme repositoriosta nämä Peren tiedostot kuitenkin puuttuivat, mikä selitti aiemman hämmennyksen.",
+          "Onneksi asia saatiin vihdoin selvitettyä perinpohjaisesti, aloin heti tutkia Peren koodipohjaa, jotta pääsisin huomenna aloittamaan työn puhtaasti oikealta pohjalta.",
+          "Työpäivän päätteeksi kävimme tyttöjen kanssa syömässä ulkona, minkä jälkeen tapasimme paikallisen kaverimme Iqrashin ja hänen serkkunsa Usmanin.",
+          "He veivät meidät kierrokselle erilaisiin kulttuurillisiin kohteisiin sekä omaan lapsuudenkyläänsä, upeaan Miravetiin.",
+          "Kierroksen aikana kävimme muun muassa Miravetin kylän hautausmaalla (Cementiri de Miravet), joka sijaitsee aivan massiivisen Miravetin linnan kupeessa korkealla kallionrinteellä.",
+          "Paikka on historiallisesti todella vaikuttava: Miravetin linna (Castell de Miravet) on yksi koko Katalonian merkittävimmistä keskiaikaisista temppeliherrojen linnoituksista, ja sen jyrkät muurit kohoavat dramaattisesti suoraan Ebro-joen yläpuolelle.",
+          "Aivan linnan muurien alapuolella kallion rinteessä sijaitseva vanha hautausmaa tarjoaa huikeat ja rauhalliset näkymät alas jokilaaksoon ja valkoiseksi kalkittuun vanhaan kylään, mikä teki iltavisiitistä erityisen tunnelmallisen ja mieleenpainuvan.",
+          "Kierroksen jälkeen palasimme takaisin kotiin Móra d'Ebreen, ja tapahtumarikas päivä päättyi hyvillä mielin siihen."
+        ],
+        tr: [
+          "Salı günü erken başladı; evimizde haftalık temizlik günüydü. Her zamanki Free Mán kafemize gittik, kahve içtik ve günün yemeklerini alıp temiz evimize geri döndük.",
+          "Saat 11.00'de iş rehberimiz Emilio ve projede yer alan diğer çalışan Pere ile uzaktan toplantıya katıldık.",
+          "Projede ne durumda olduğumuzu konuşurken beklenmedik bir sürpriz yaşadık: #4 numaralı göreve neredeyse en baştan başlamam gerekiyormuş.",
+          "O zamana kadar bütün kodları sıfırdan kendim yazmıştım; fakat arka planda Pere'nin yazdığı kodların bulunduğu ve değişikliklerin bunların üzerine yapılması gerektiği ortaya çıktı.",
+          "Kullandığımız repoda bu dosyalar eksikti; bu da önceki kafa karışıklığını açıklıyordu.",
+          "Sorun nihayet tamamen aydınlandı; ertesi gün doğru temelden temiz bir başlangıç yapabilmek için hemen Pere'nin kodlarını incelemeye başladım.",
+          "İşten sonra kızlarla birlikte dışarıda yemek yedik ve ardından yerel arkadaşımız Iqrash ile kuzeni Usman ile buluştu.",
+          "Bizi çeşitli kültürel yerleri gezdirdiler ve Iqrash'ın çocukluk köyü olan güzel Miravet'e götürdüler.",
+          "Miravet Mezarlığı'nı ziyaret ettik; mezarlık, muhteşem Miravet Kalesi'nin yanında, kayalık yamaçta yüksek bir noktada bulunuyor.",
+          "Tarihi açıdan kale, Katalonya'nın en önemli ortaçağ Tapınakçı kalelerinden biridir ve dik duvarları Ebro Nehri'nin hemen üstünden yükselir.",
+          "Kaleden aşağıda kalan eski mezarlık, nehir vadisine ve beyaza boyanmış eski köye sakin ve muhteşem manzaralar sunuyor.",
+          "Gezi sonrası Móra d'Ebre'deki evimize dönüp hareketli günü iyi bir ruh haliyle tamamladık."
+        ]
+      },
+      tags: ["work in progress", "culture", "travel"], imageAlt: { en: "Illustrated placeholder for Miravet Castle and the evening trip", fi: "Kuvituksellinen paikkamerkki Miravetin linnasta ja iltaretkeä varten", tr: "Miravet Kalesi ve akşam gezisi için temsili çizim" }
+    },
+    {
+      slug: "full-day-on-peres-code-base", date: "2026-11-18", category: "Internship", location: "Móra d’Ebre",
+      title: { en: "A Full Day Working on Pere's Code Base", fi: "Koko päivä koodin ja Peren pohjan parissa", tr: "Pere'nin Kod Temeli Üzerinde Bütün Gün Çalışmak" },
+      summary: {
+        en: "I studied Pere's code and worked throughout the day on the data pipeline and backup changes for Task 4.",
+        fi: "Tutkin Peren koodipohjaa ja toteutin koko päivän ajan dataputken ja varmuuskopioinnin #4-muutoksia sen päälle.",
+        tr: "Pere'nin kod temelini inceleyip bütün gün 4. görevin veri hattı ve yedekleme değişiklikleri üzerinde çalıştım."
+      },
+      paragraphs: {
+        en: [
+          "Wednesday began calmly over breakfast. After taking my coffee, I went straight to the computer and devoted practically the whole day to understanding and implementing the project.",
+          "Most of my time went into studying Pere's code and deciding how to implement the data pipeline and backup changes for Task 4 cleanly on top of the existing structure.",
+          "Once the structure and logic became clearer, I began the actual implementation.",
+          "In the evening, I took a break for a light meal and went to bed to recharge for the next day."
+        ],
+        fi: [
+          "Päivä alkoi rauhallisesti aamupalan merkeissä, minkä jälkeen nappasin kahvikupin käteen ja siirryin suoraan koneen äärelle.",
+          "Olin varautunut tähän päivään täysipainoisena työpäivänä, ja niinpä koodasin ja selvitin asioita käytännössä koko päivän.",
+          "Suurin osa ajasta meni siihen, että tutkin huolellisesti Peren koodipohjaa ja mietin, miten dataputken ja varmuuskopioinnin (#4) muutokset on järkevin ja siistein toteuttaa suoraan sen päälle.",
+          "Kun rakenne ja logiikka alkoivat hahmottua selkeämmin, pääsin myös itse varsinaiseen toteutustyöhön kiinni.",
+          "Illalla oli aika pitää tauko ja syödä iltapalaa, minkä jälkeen painuimme nukkumaan lataamaan akkuja seuraavaa päivää varten."
+        ],
+        tr: [
+          "Çarşamba kahvaltıyla birlikte sakin başladı. Kahvemi aldıktan sonra doğruca bilgisayarın başına geçtim.",
+          "Günü hemen hemen tamamen projeyi anlamaya ve uygulamaya ayırmaya hazırdım.",
+          "Zamanın büyük bölümü Pere'nin kod temelini incelemek ve #4 görevindeki veri hattı ile yedekleme değişikliklerini mevcut yapının üzerine en temiz şekilde nasıl uygulayacağımı belirlemekle geçti.",
+          "Yapı ve mantık daha netleşince doğrudan uygulama aşamasına geçtim.",
+          "Akşam hafif bir ara verip yemek yedikten sonra ertesi güne hazırlık amacıyla uykuya gittik."
+        ]
+      },
+      tags: ["work in progress", "data pipeline", "backups"], imageAlt: { en: "Illustrated placeholder for a full day coding on Pere's code base", fi: "Kuvituksellinen paikkamerkki koko päivän koodauksesta Peren pohjan parissa", tr: "Pere'nin kod temeli üzerinde bütün gün kodlama için temsili çizim" }
+    },
+    {
+      slug: "long-workday-packing-for-barcelona", date: "2026-11-19", category: "Travel", location: "Móra d’Ebre · Barcelona",
+      title: { en: "A Long Workday and Packing for Barcelona", fi: "Pitkä työpäivä ja pakkaamista Barcelonaa varten", tr: "Uzun Bir İş Günü ve Barselona İçin Hazırlık" },
+      summary: {
+        en: "I spent a long day refining the data pipeline, then we shopped and packed for the Barcelona trip from 20 to 23 November.",
+        fi: "Työpäivä venyi dataputken hiomiseen, minkä jälkeen ostimme eväitä ja pakkasimme tavarat neljän päivän Barcelona-reissua varten.",
+        tr: "Veri hattını geliştirmek için uzun bir iş günü geçirdik; ardından 20-23 Kasım Barselona gezisi için yemek ve dört günlük bavullarımızı hazırladık."
+      },
+      paragraphs: {
+        en: [
+          "Thursday began in the usual calm way with a small breakfast. Afterward, I went straight back to work on the data pipeline for Task 4 built on Pere's code base.",
+          "The work continued quite late as the implementation needed further research, testing and polishing.",
+          "Once the work was finally finished, we went to buy food and supplies for the Barcelona trip the following day.",
+          "We also began packing and preparing for the four-day journey from 20 to 23 November.",
+          "As we packed, the contrast between everyday life in Móra d’Ebre and the upcoming Barcelona trip became even clearer.",
+          "We went to sleep to recharge before the journey."
+        ],
+        fi: [
+          "Torstai käynnistyi tuttuun ja rauhalliseen tapaan pienen aamupalan merkeissä, minkä jälkeen siirryin suoraan työnteon ääreen.",
+          "Tänään työt venyivät kuitenkin melko myöhään Peren koodipohjan päälle rakennettavan dataputken (#4) parissa riitti taas tutkittavaa, testattavaa ja hiottavaa.",
+          "Kun vauhtiin pääsi, aika kului huomaamatta.",
+          "Kun työkoneet saatiin vihdoin kiinni myöhään, suuntasimme vielä yhdessä ostamaan eväitä ja syötävää seuraavan päivän Barcelona-matkaa varten.",
+          "Samalla aloitimme tavaroiden kasaamisen ja pakkaamisen neljän päivän reissua varten (20.–23. marraskuuta), jotta aamulla päästäisiin liikkeelle mahdollisimman sujuvasti.",
+          "Pakkaamisen ja viimeisten valmistelujen lomassa alkoi jo kunnolla tuntua, että pian vaihdetaan maisemaa Móra d'Ebren arjesta kohti Barcelonaa.",
+          "Oli aika käydä nukkumaan ja kerätä voimia reissun lähtöä varten."
+        ],
+        tr: [
+          "Perşembe günü küçük bir kahvaltıyla her zamanki sakin başlangıcını yaptı; ardından Pere'nin kod temelinin üzerine inşa edilen #4 veri hattına hemen çalışmaya başladım.",
+          "Uygulama daha fazla araştırma, test ve düzeltme gerektirdiği için iş oldukça geç saatlere kadar sürdü.",
+          "Çalışma sonunda birlikte ertesi günki Barselona gezisi için yiyecek ve ihtiyaçları almaya gittik.",
+          "Aynı zamanda 20-23 Kasım tarihleri arasındaki dört günlük seyahat için bavullarımızı hazırlamaya başladık.",
+          "Hazırlıklarımız sırasında Móra d’Ebre'deki günlük yaşamdan Barselona’ya geçecek olmamızın heyecanı giderek artıyordu.",
+          "Gezi için güç toplamaya uykuya gittik."
+        ]
+      },
+      tags: ["work in progress", "Barcelona", "packing"], imageAlt: { en: "Illustrated placeholder for packing and preparing for a Barcelona trip", fi: "Kuvituksellinen paikkamerkki pakkaamisesta ja Barcelona-matkan valmisteluista", tr: "Barselona gezisi için hazırlık ve bavul düzenleme için temsili çizim" }
+    },
+    {
+      slug: "delayed-train-first-barcelona-day", date: "2026-11-20", category: "Travel", location: "Móra d’Ebre · Barcelona",
+      title: { en: "A Delayed Train and the First Night in Barcelona", fi: "Odottamaton lähtö Barcelonaan ja ensimmäinen yö", tr: "Geciken Tren ve Barselona'daki İlk Gece" },
+      summary: {
+        en: "We left for Barcelona, waited through changing train information and eventually caught the delayed train, then visited the office and settled into our Airbnb.",
+        fi: "Lähdimme Barcelonan-matkalle, odottelimme vaihtelevia junatiedotteita ja lopulta nousimme tunnin myöhässä olleeseen junaan, kävimme toimistolla ja muutimme Airbnb-asuntoon.",
+        tr: "Barselona'ya yola çıktık, değişken tren bilgilerini bekledik ve sonunda bir saat gecikmeli trene binip ofisi ziyaret ettikten sonra Airbnb'de kalmaya yerleştik."
+      },
+      paragraphs: {
+        en: [
+          "Friday, 20 November, was finally the long-awaited Barcelona day.",
+          "We got up early with the girls, packed small snacks for the train journey and walked to Móra la Nova station. We arrived in good time and waited for our train. The departure board initially kept changing between an on-time departure, a one-hour delay and an on-time departure again. In the end, the train really was one hour late, but the journey itself was calm.",
+          "When we arrived in Barcelona, we walked to the workplace. Along the way, we admired colourful wall paintings that gave the city an energetic feel. At the office, we received a few important updates about our work, and Emilio also shared good tips and recommendations for sights we should visit during our trip.",
+          "After work, we walked to our Airbnb and admired the area's impressive architecture along the way. Once we arrived, we unloaded our bags and rested for a moment. We soon went out for a short walk around the neighbourhood, and after our outing we went to bed to recharge for the Barcelona days ahead."
+        ],
+        fi: [
+          "Päivä oli vihdoin se kauan odotettu Barcelona-päivä!",
+          "Heräsimme tyttöjen kanssa ajoissa, pakkasimme mukaan pienet välipalat junamatkaa varten ja lähdimme kävelemään kohti Móra la Novan juna-asemaa. Olimme hyvissä ajoin asemalla ja odotimme omaa junamme. Aikataulunäyttö oli aluksi epävarma: välillä juna oli ajoissa, sitten tunnin myöhässä ja hetken päästä taas ajallaan. Lopulta selvisi, että juna oli tunnin myöhässä, mutta itse junamatka sujui rauhallisesti.",
+          "Kun saavuimme Barcelonaan, lähdimme kävelemään kohti työpaikkaa. Matkalla bongasimme hienoja seinämaalauksia, jotka toivat kaupunkiin elävän fiiliksen. Perillä saimme muutaman tärkeän lisätiedon töihin liittyen, ja Emilio antoi myös hyviä vinkkejä ja suosituksia nähtävyyksistä.",
+          "Työpäivän jälkeen kävelimme varaamaamme Airbnb-asuntoon ihmetellen upeita arkkitehtuurirakennuksia. Perillä laskimme tavarat alas ja istahdimme hetkeksi hengähtämään. Pian lähdimme pienelle kävelylle lähialueelle katsomaan ympäristöä. Palattuamme asunnolle oli aika painua nukkumaan ja ladata akkuja seuraavia Barcelonan-päiviä varten."
+        ],
+        tr: [
+          "20 Kasım Cuma günü nihayet uzun zamandır beklediğimiz Barselona günüydü.",
+          "Kızlarla birlikte erken kalktık, tren yolculuğu için küçük atıştırmalıkları çantaya koyduk ve Móra la Nova tren istasyonuna yürüdük. İstasyona erkenden vardık ve trenimizi bekledik. Tabelada önce trenin zamanında olduğu, sonra bir saat gecikmeli olduğu ve kısa süre sonra tekrar zamanında olduğu yazdı. Sonunda trenin gerçekten bir saat gecikmeli olduğu anlaşıldı, ama yolculuk kendisi oldukça sakindi.",
+          "Barselona'ya ulaştığımızda işe yürüdük. Yol boyunca şehre canlı bir hava katan renkli duvar resimlerini gördük. Ofiste işlerle ilgili önemli bilgiler aldık; Emilio ayrıca gezimizde görmemiz gereken yerler için tavsiye ve öneriler verdi.",
+          "İşten sonra Airbnb'ye yürüdük ve yol boyunca etkileyici mimari yapıları beğendik. Vardığımızda bavullarımızı indirdik ve biraz dinlendik. Kısa süre sonra çevreyi keşfetmek için mahallede küçük bir yürüyüşe çıktık. Eve döndüğümüzde, önümüzdeki Barselona günleri için şarj olmak adına uyuma zamanıydı."
+        ]
+      },
+      tags: ["Barcelona", "train", "Airbnb"], imageAlt: { en: "Illustrated placeholder for the delayed train and first day in Barcelona", fi: "Kuvituksellinen paikkamerkki junaviivästyksestä ja Barcelonan ensimmäisestä päivästä", tr: "Geciken tren ve Barselona'nın ilk günü için temsili çizim" }
+    },
+    {
+      slug: "street-procession-banksy-and-sagrada-familia", date: "2026-11-21", category: "Experiences", location: "Barcelona",
+      title: { en: "Street Processions, Banksy and the Wonder of Sagrada Família", fi: "Katukulkueita, Banksyn taidetta ja Sagrada Famílian lumoa", tr: "Sokak Alayları, Banksy ve Sagrada Família Harikası" },
+      summary: {
+        en: "We explored Barcelona's streets, saw a Catalan cercavila and a protest, visited the Banksy Museum and ended the day at Sagrada Família.",
+        fi: "Tutkimme Barcelonan katuja, näimme katalonialaisen cercavillan ja mielenosoituksen, kävimme Banksy-museossa ja päätimme päivän Sagrada Famíliassa.",
+        tr: "Barselona'nın sokaklarını keşfettik, bir Katalan alayı ve protesto gördük, Banksy Müzesini ziyaret ettik ve günü Sagrada Família'da tamamladık."
+      },
+      paragraphs: {
+        en: [
+          "Saturday, 21 November, began a little later than usual because the previous day's journey and train waiting had left us tired.",
+          "After a restful morning, we went out to experience Barcelona in daylight. We walked through lively streets, admired architecture and stopped at shops and local bakeries. We saw a traditional Catalan cercavila with grallas, drums, gegants and dancers. We also saw a demonstration about the Catalan education system.",
+          "For me, the highlight was the Banksy Museum. It presented works with sharp humour, social criticism, anti-war messages and strong visual storytelling. We took photos by the artworks and I bought a book about Banksy's works, their backgrounds and explanations.",
+          "After lunch, we continued through the city and listened to street musicians. We then visited Sagrada Família, Antoni Gaudí's world-famous basilica with nature-inspired towers and detailed facades. Building work has continued for more than a century.",
+          "We ended the long day by having a familiar meal at McDonald's before returning tired but happy to the Airbnb."
+        ],
+        fi: [
+          "Lauantaiaamu lähti käyntiin tavallista myöhemmin, sillä edellisen päivän matka ja junan odottelu olivat painaneet hieman jäsenissä.",
+          "Saatuamme itsemme rauhassa valmiiksi suuntasimme tyttöjen kanssa ulos tutkimaan Barcelonaa päivänvalossa.",
+          "Päivän aikana kävelimme vilkkaiden katujen, upean arkkitehtuurin, kauppojen ja herkullisten paikallisten leipomoiden keskellä. Näimme perinteisen katalonialaisen cercavillan värikkäine gralla-puhaltimineen, rummuineen, jättimäisine nukkehahmoineen ja tanssijoineen. Näimme myös Katalonian koulutusjärjestelmää koskevan mielenosoituksen.",
+          "Päivän ehdottomasti mahtavin kokemus oli Banksy-museo. Museo esitteli henkilöllisyytensä salassa pitävän brittiläisen katutaiteilijan teoksia eri puolilta maailmaa. Kierros yhdisti terävän huumorin, yhteiskuntakritiikin, sodanvastaisuuden ja vahvan tarinankerronnan. Otimme muistoiksi valokuvia teosten äärellä, ja ostin kirjan, jossa on Banksyn teoksia sekä niiden taustoja.",
+          "Museokierroksen jälkeen söimme ja jatkoimme kaupunkikävelyä. Kuuntelimme katumuusikoita ja suuntasimme katsomaan Sagrada Famílian basilikaa. Antoni Gaudín luonnonmuodoista inspiroituneissa torneissa, yksityiskohtaisissa julkisivuissa ja yli vuosisadan kestäneissä rakennustöissä oli aidosti lumova vaikutus.",
+          "Pitkän kaupunkipäivän päätteeksi kävimme McDonald'sissa ja palasimme asunnolle jalat väsyneinä mutta unohtumattomia muistoja rikkaampina."
+        ],
+        tr: [
+          "21 Kasım Cumartesi sabahı, bir önceki günün yolculuğu ve tren bekleyişi bizi yorduğu için biraz geç başladı.",
+          "Dinlenmiş bir sabahtan sonra kızlarla birlikte güneş ışığında Barselona'yı keşfetmeye çıktık.",
+          "Cafcaflı sokaklarda yürüdük, mimariyi izledik ve mağazalarla yerel pastanelere uğradık. Gralla, davullar, gegants ve dansçılarla gelen geleneksel bir Katalan cercavila'sı gördük. Ayrıca Katalan eğitim sistemi hakkında bir protestoya tanık olduk.",
+          "Benim için günün en önemli deneyimi Banksy Müzesi oldu. Keskin mizahı, toplumsal eleştiriyi, savaş karşıtı mesajları ve güçlü görsel anlatımı bir araya getiren eserler dünya çapında ilham verdi. Tabloların yanında fotoğraf çekindik; Banksy'nin eserleri ve bunların arka planlarıyla açıklamalarını içeren bir kitap aldım.",
+          "Öğle yemeğinden sonra şehrin sokaklarını dolaşmaya devam ettik ve sokak müzisyenlerini dinledik. Ardından Antoni Gaudí'nin doğadan ilham alan kuleleri ve ayrıntılı cepheleriyle dünyanın tanıdığı Sagrada Família'yı gördük. İnşaat çalışmaları bir yüzyıldan uzun süredir sürüyor.",
+          "Uzun günü McDonald's'ta tanıdık bir yemek yiyerek bitirdik ve yorgun ama unutulmaz anılarla dolu olarak Airbnb'ye döndük."
+        ]
+      },
+      tags: ["Banksy", "Sagrada Família", "Catalan culture"], imageAlt: { en: "Illustrated placeholder for Barcelona streets, Banksy and Sagrada Família", fi: "Kuvituksellinen paikkamerkki Barcelonan kaduista, Banksystä ja Sagrada Famíliasta", tr: "Barselona sokakları, Banksy ve Sagrada Família için temsili çizim" }
+    },
+    {
+      slug: "museums-personal-time-and-turkish-food", date: "2026-11-22", category: "Daily Life", location: "Barcelona",
+      title: { en: "Museums, Personal Time and Turkish Flavours in Barcelona", fi: "Museokierroksia, omaa aikaa ja turkkilaisia herkkuja Barcelonassa", tr: "Barselona'da Müze Turu, Kişisel Zaman ve Türk Lezzetleri" },
+      summary: {
+        en: "We explored shops and museums, took some time apart in the afternoon and ended the day with Turkish food and a relaxed evening together.",
+        fi: "Kiersimme kauppoja ja museoita, vietimme iltapäivällä erillistä omaa aikaa ja palasimme iltana tyttöjen kanssa yhdessä ololle turkkilaisen ruoan jälkeen.",
+        tr: "Mağaza ve müzeleri gezdik, öğleden sonra biraz ayrı zaman geçirdik ve akşam Türk yemeklerinden sonra birlikte rahat bir geceye dönüştük."
+      },
+      paragraphs: {
+        en: [
+          "Sunday, 22 November, began later again because the previous day's long walk was still felt in our legs.",
+          "After the calm morning, we went out to continue exploring Barcelona. We visited shops and several museums and enjoyed the city's rich cultural offerings.",
+          "In the afternoon, we took some time apart. I visited Sofra Restaurante, a Turkish restaurant, and enjoyed a warm, home-like meal that brought a comforting taste of familiarity during the exchange.",
+          "In the evening, we returned to the Airbnb and shared stories from our separate adventures. The day ended with a relaxed evening together while preparing for Monday's return to Móra d'Ebre."
+        ],
+        fi: [
+          "Sunnuntaiaamu lähti käyntiin taas tavallista myöhemmin, sillä edellisen päivän pitkä kaupunkikierros tuntuisi vielä jaloissa.",
+          "Rauhallisen aamun jälkeen lähdimme tyttöjen kanssa jatkamaan Barcelonan tutkimista.",
+          "Alkuosa päivästä kului kaupoissa, museoissa ja kaupungin kulttuuritarjonnassa, ja aika hurahti huomaamatta.",
+          "Iltapäivällä erosimme hetkeksi tyttöjen kanssa omille teillemme. Kävin turkkilaisessa Sofra Restaurante -ravintolassa, ja ruoka oli todella hyvää ja toi kotoisan makuelämyksen reissuviikonloppuun.",
+          "Illalla palasimme kukin tahoiltamme takaisin Airbnb-asunnolle. Vaihdoimme kuulumiset päivän seikkailuista, rentouduimme yhdessä ja valmistautuimme paluumatkaan Móra d'Ebreen."
+        ],
+        tr: [
+          "22 Kasım Pazar sabahı, bir önceki günün uzun yürüyüşü hala ayaklarda hissedildiği için yine biraz geç başladı.",
+          "Sakin bir sabahtan sonra kızlarla birlikte Barselona'yı keşfetmeye devam ettik.",
+          "Günün ilk bölümünü mağazalarda ve müzelerde gezerek, şehrin kültürel seçeneklerini deneyimleyerek geçirdik.",
+          "Öğleden sonra kızlarla birlikte kısa bir süre farklı yollar seçtik. Ben Sofra Restaurante adlı Türk restoranına gittim; sıcak, ev gibi bir yemek yiyip değişim gezisi ortasında bana kucak açan bir lezzet deneyimi yaşadım.",
+          "Akşam herkes ayrı maceralarından Airbnb'ye döndü ve günün hikâyelerini paylaşınca bizi Móra d'Ebre'e dönüş hazırlığı bekliyordu."
+        ]
+      },
+      tags: ["museums", "personal time", "Turkish food"], imageAlt: { en: "Illustrated placeholder for museums and Turkish food in Barcelona", fi: "Kuvituksellinen paikkamerkki museoista ja turkkilaisesta ruoasta Barcelonassa", tr: "Barselona'daki müzeler ve Türk yemekleri için temsili çizim" }
+    },
+    {
+      slug: "last-barcelona-day-pigeons-and-return-trip", date: "2026-11-23", category: "Travel", location: "Barcelona · Móra la Nova · Móra d’Ebre",
+      title: { en: "The Last Day in Barcelona, Pigeons and an Eventful Return", fi: "Viimeinen päivä Barcelonassa, pulukuvia ja tapahtumarikas paluumatka", tr: "Barselona'daki Son Gün, Güvercinler ve Hareketli Dönüş" },
+      summary: {
+        en: "We worked, shopped and took memorable pigeon photos before a train argument and a warm ride home from Móra la Nova.",
+        fi: "Työskentelimme, shoppailimme ja otimme pulukuvia ennen junassa sattunutta riitaa ja lämminhenkistä kyyditystä Móra la Novasta.",
+        tr: "Çalıştık, alışveriş yaptık ve tren içindeki tartışmadan önce güvercinlerle fotoğraf çekindik; Móra la Nova'dan eve sıcak bir yolculukla döndük."
+      },
+      paragraphs: {
+        en: [
+          "Monday, 23 November, began early with packing and checking out before we moved to the Barcelona office for the workday.",
+          "After work, we continued shopping and exploring the city, including clothing shops and a huge LEGO store. We saw a man offering bird food to passers-by, and tame pigeons sat directly on people's arms and shoulders. We tried it too and took fun photos.",
+          "In the evening, we went to the train station for the return journey. This time, the ride was less peaceful: two passengers began arguing and the situation became heated enough for guards to intervene.",
+          "Apart from that incident, the journey went well. At Móra la Nova station, our friend Pol and his mother had come to pick us up. They drove us directly home to Móra d'Ebre, ending a long and eventful day."
+        ],
+        fi: [
+          "Maanantaiaamu lähti käyntiin hyvissä ajoin, sillä edessä oli tavaroiden pakkaaminen ja uloskirjautuminen sekä siirtyminen Barcelonan toimistolle.",
+          "Työpäivä sujui reippaasti, ja sen jälkeen päätimme käyttää viimeiset tunnit vielä kaupunkielämän parissa. Jatkoimme shoppailua ja kävimme muun muassa vaatekaupoissa sekä valtavassa LEGO-kaupassa.",
+          "Kadulla törmäsimme erikoiseen tilanteeseen: mies jakoi linnunruokaa ohikulkijoille, ja kesyt pulut lensivät ihmisten käsivarsille ja olkapäille. Me päätimme kokeilla ja otimme kuvat pulujen kanssa. Tilanne oli jännittävä ja vähän pelottava, mutta siitä jäi hauska muistikuva.",
+          "Illan tullen suuntasimme juna-asemalle kotimatkaa varten. Kesken ajon kaksi matkustajaa riitaantui, tilanne äityi kiivaaksi ja vartijoiden täytyi lopulta tulla väliin.",
+          "Saavutessamme Móra la Novaan tutut ystävämme Pol ja hänen äitinsä odottivat meitä autolla. He veivät meidät suoraan kotiovelle Móra d'Ebreen, ja pitkä tapahtumarikas päivä päättyi kiitollisena."
+        ],
+        tr: [
+          "23 Kasım Pazartesi sabahı, valizleri toplamak ve check-out işlemlerini yapmak için erken başladı.",
+          "Gün boyunca Barcelona ofisine giderek işi tamamladık; işten sonra da şehrin tadını çıkarmaya devam etmek istedik.",
+          "Alışverişe devam ettik; giyim mağazalarıyla devasa bir LEGO mağazasını gezdik. Sokakta yemek dağıtan bir adamın çevresine toplanan güvercinler insanların kollarına ve omuzlarına kondu. Biz de denemek için kuşlarla fotoğraf çekindik. Biraz heyecanlı ve korkutucu olsa da çok eğlenceli ve benzersiz bir hatıra oldu.",
+          "Akşam tren istasyonuna giderek Móra d'Ebre'a dönüş için yolculuğa çıktık. Bu kez iki yolcunun sert tartışması başladı ve güvenlik görevlileri duruma müdahale etmek zorunda kaldı.",
+          "Olay dışında yolculuk iyi geçti. Móra la Nova istasyonunda arkadaşımız Pol ve annesi bizi karşılamaya gelmişti. Bizi doğrudan Móra d'Ebre'deki evin kapısına bıraktılar."
+        ]
+      },
+      tags: ["Barcelona", "shopping", "pigeons", "return journey"], imageAlt: { en: "Illustrated placeholder for the last day in Barcelona and return journey", fi: "Kuvituksellinen paikkamerkki Barcelonan viimeisestä päivästä ja paluumatkasta", tr: "Barselona'daki son gün ve dönüş yolculuğu için temsili çizim" }
+    },
+    {
+      slug: "rasquera-history-catalan-culture-and-local-friends", date: "2026-11-15", category: "Travel", location: "Rasquera",
+      title: { en: "A Trip to Rasquera, Local Treats and Conversations About Catalonia", fi: "Retki Rasqueraan, paikallisia herkkuja ja syvällisiä keskusteluja Kataloniasta", tr: "Rasquera Gezisi, Yerel Lezzetler ve Katalonya Üzerine Sohbetler" },
+      summary: {
+        en: "Eloi and his friends showed us around Rasquera, shared local pastries and spoke openly about Catalan history, culture and identity.",
+        fi: "Eloi ja hänen ystävänsä esittelivät meille Rasqueraa, tarjosivat paikallisia leivonnaisia ja kertoivat Katalonian historiasta, kulttuurista ja identiteetistä.",
+        tr: "Eloi ve arkadaşları bize Rasquera'yı gezdirdi, yerel hamur işlerini tattırdı ve Katalonya'nın tarihi, kültürü ve kimliği hakkında içtenlikle konuştu."
+      },
+      paragraphs: {
+        en: [
+          "On Sunday, the three of us took the bus to the village of Rasquera to meet Eloi, a student at our host school's partner institution. He had also invited two of his friends, Andreu and Jana, and Jana's sister Vinyet joined us later.",
+          "The local young people welcomed us warmly and showed us around the village's historic, cultural and most beautiful spots. Andreu and Jana told us about its history and culture so vividly and knowledgeably that it was fascinating to listen to them. Along the way, they bought us some local pastries, which we tasted while sitting together and chatting about all sorts of things. This has definitely been my favourite day of the exchange so far, and I know I will remember it with warmth and joy for a long time!",
+          "While waiting for the bus back to Móra d’Ebre, we had a long, thoughtful conversation about Catalonia. We heard directly from local people how Catalans feel about Spain, how they feel they have been treated unfairly, and how strongly they believe Spain is trying to erase Catalan culture and identity. Hearing these perspectives straight from young people was truly eye-opening.",
+          "The bus ride back to Móra d’Ebre was peaceful. It was already dark outside, and I listened to music while watching the evening scenery glide past the window."
+        ],
+        fi: [
+          "Sunnuntaina lähdimme tyttöjen kanssa kolmestaan bussilla Rasqueran kylään tapaamaan vastaanottavan oppilaitoksemme koordinaattorin oppilasta Eloita. Eloi oli kutsunut mukaan myös kaksi ystäväänsä, Andreun ja Janan, ja myöhemmin seuraamme liittyi Janan sisko Vinyet.",
+          "Paikalliset nuoret ottivat meidät upeasti vastaan ja veivät meidät katsomaan kylän historiallisia, kulttuurillisia ja kauneimpia paikkoja. Erityisesti Andreu ja Jana osasivat kertoa kylän historiasta ja kulttuurista todella elävästi ja asiantuntevasti, mikä oli mielettömän siistiä kuunneltavaa. Kierroksen lomassa he ostivat meille paikallisia leivonnaisia, joita maistelimme yhdessä istuskellen ja kaikesta maan ja taivaan välillä jutellen. Tämä on ehdottomasti ollut tähänastisen vaihtoni lempipäivä, ja uskon muistelevani sitä lämmöllä ja ilolla vielä pitkään!",
+          "Odotellessamme paluubussia Móra d'Ebreen juttelimme vielä pitkään ja syvällisesti Kataloniasta. Kuulimme paikallisilta suoraan, miten katalonialaiset suhtautuvat Espanjaan, miten he kokevat tulleensa tietyllä tapaa sorretuiksi ja miten vahvasti heistä tuntuu, että Espanja yrittää häivyttää katalonialaista kulttuuria ja identiteettiä. Oli todella silmiä avaavaa kuulla näitä ajatuksia suoraan nuorilta itseltään.",
+          "Bussimatka takaisin Móra d'Ebreen sujui rauhallisesti. Ulkona oli jo pimeää, ja minä uppouduin kuuntelemaan musiikkia samalla, kun katselin ikkunasta ohi lipuvia iltamaisemia."
+        ],
+        tr: [
+          "Pazar günü üçümüz Rasquera köyüne gitmek ve ev sahibi kurumumuzun koordinatörünün öğrencisi Eloi ile buluşmak için otobüse bindik. Eloi, arkadaşları Andreu ve Jana'yı da davet etmişti; Jana'nın kız kardeşi Vinyet de daha sonra bize katıldı.",
+          "Yerel gençler bizi harika karşıladı ve köyün tarihî, kültürel ve en güzel yerlerini gezdirdi. Özellikle Andreu ve Jana'nın köyün tarihini ve kültürünü canlı ve bilgili bir şekilde anlatması dinlemesi çok keyifliydi. Gezi sırasında bize yerel hamur işleri aldılar; birlikte oturup tadarken akla gelebilecek her şey hakkında sohbet ettik. Bu, değişim programım boyunca şimdiye kadarki en sevdiğim gün oldu. Uzun süre sevgiyle ve mutlulukla hatırlayacağıma eminim!",
+          "Móra d’Ebre'ye dönüş otobüsünü beklerken Katalonya hakkında uzun ve derin bir sohbet daha ettik. Yerel gençlerden Katalanların İspanya'ya nasıl baktığını, kendilerini bir bakıma baskı görmüş hissettiklerini ve İspanya'nın Katalan kültürünü ve kimliğini silmeye çalıştığına ne kadar güçlü inandıklarını doğrudan dinledik. Bu düşünceleri gençlerin kendilerinden duymak gerçekten ufuk açıcıydı.",
+          "Móra d’Ebre'ye dönüş yolculuğumuz çok sakindi. Hava çoktan kararmıştı; ben müzik dinlerken pencereden akıp giden akşam manzaralarını izledim."
+        ]
+      },
+      tags: ["travel", "culture", "experiences"], imageAlt: { en: "Illustrated placeholder for a visit to Rasquera and conversations about Catalonia", fi: "Kuvituksellinen paikkamerkki Rasqueran-vierailusta ja Kataloniaa koskevista keskusteluista", tr: "Rasquera ziyareti ve Katalonya üzerine sohbetler için temsili çizim" }
+    },
+    {
+      slug: "storm-guests-and-tortilla-kitchen-mishaps", date: "2026-11-14", category: "Experiences", location: "Móra d’Ebre",
+      title: { en: "A Thunderstorm, Guests and a Few Kitchen Mishaps", fi: "Ukkosta, vieraita ja hieman kommelluksia keittiössä", tr: "Fırtına, Misafirler ve Mutfakta Ufak Aksilikler" },
+      summary: {
+        en: "We prepared for Pol and his brother's visit and tortilla de patatas, but missing kitchen tools made the cooking a little chaotic—and very funny.",
+        fi: "Valmistauduimme Polin ja hänen veljensä vierailuun ja tortilla de patatasin kokkailuun, mutta puuttuvat keittiövälineet tekivät valmistuksesta hieman kaoottista ja hauskaa.",
+        tr: "Pol ve kardeşinin ziyareti ve tortilla de patatas yapımı için hazırlandık; eksik mutfak gereçleri yemek hazırlığını biraz kaotik ama çok eğlenceli hale getirdi."
+      },
+      paragraphs: {
+        en: [
+          "We got up fairly early on Saturday because we needed to buy the ingredients for the afternoon's cooking with Pol and his brother. Emilia and I went to the shop and got everything we needed, then came back to tidy up a little more so the apartment would be ready for guests.",
+          "A few hours passed while we waited for them. We listened to the thunder rumbling outside and found little things to do to pass the time. Eventually Pol and his brother arrived and got started on making tortilla de patatas.",
+          "The cooking turned into a rather unusual and memorable experience: our apartment did not have all the kitchen tools and dishes needed to make and flip a traditional Spanish omelette. The missing equipment meant the result did not turn out quite right, but we took it in good humour. Cooking together and laughing at the mishaps still made for a really fun evening! After our guests left, we relaxed and began getting ready for Sunday."
+        ],
+        fi: [
+          "Lauantaina heräsimme suhteellisen aikaisin, sillä meidän täytyi käydä ostamassa ainekset Polin ja hänen veljensä iltapäivän kokkailuja varten. Kävimme Emilian kanssa kaupassa ja hoidimme ostokset kuntoon. Palasimme sitten asunnolle siivoamaan vielä hieman lisää, jotta koti olisi varmasti vieraskunnossa.",
+          "Vieraita odotellessa ehti kulua muutama tunti. Kuuntelimme ulkona jyrisevää ukkosta ja puuhastelimme kaikenlaista pientä ajan kuluksi. Lopulta Pol ja hänen veljensä saapuivat ja pääsivät aloittamaan tortilla de patatasin valmistamisen.",
+          "Kokkailusta muodostui varsin erikoinen ja mieleenpainuva kokemus, sillä asunnoltamme ei löytynyt kaikkia niitä keittiövälineitä ja astioita, joita perinteisen espanjalaisen munakkaan valmistus ja kääntäminen olisi vaatinut. Puuttuvien välineiden takia lopputulos epäonnistui hieman, mutta otimme tilanteen huumorilla. Yhdessä tekeminen ja kommelluksille nauraminen teki illasta silti todella hauskan! Vieraiden lähdettyä rauhoituimme ja aloimme valmistautua sunnuntaihin."
+        ],
+        tr: [
+          "Cumartesi günü nispeten erken kalktık; çünkü Pol ve kardeşiyle öğleden sonra yapacağımız yemek için malzemeleri almamız gerekiyordu. Emilia'yla markete gidip gerekenleri aldık, ardından misafirler için evimizi biraz daha toparlamak üzere geri döndük.",
+          "Onları beklerken birkaç saat geçti. Dışarıda gürleyen gök gürültüsünü dinledik ve vakit geçirmek için ufak tefek işlerle uğraştık. Sonunda Pol ve kardeşi geldi ve tortilla de patatas yapmaya başladılar.",
+          "Yemek hazırlığı oldukça sıra dışı ve akılda kalıcı bir deneyime dönüştü; çünkü evimizde geleneksel İspanyol omletini hazırlamak ve çevirmek için gereken tüm mutfak gereçleri ve tabaklar yoktu. Eksik malzemeler yüzünden sonuç pek başarılı olmadı, ama durumu eğlenceyle karşıladık. Birlikte yemek yapmak ve aksiliklere gülmek yine de akşamı çok keyifli hale getirdi! Misafirler gittikten sonra dinlendik ve pazar gününe hazırlanmaya başladık."
+        ]
+      },
+      tags: ["daily life", "cooking", "experiences"], imageAlt: { en: "Illustrated placeholder for a stormy day, guests and a tortilla de patatas cooking mishap", fi: "Kuvituksellinen paikkamerkki ukkosesta, vieraista ja tortilla de patatasin kokkailukommelluksista", tr: "Fırtınalı bir gün, misafirler ve tortilla de patatas hazırlığındaki aksilikler için temsili çizim" }
+    },
+    {
+      slug: "getting-ready-for-guests-and-following-up-on-review", date: "2026-11-13", category: "Internship", location: "Móra d’Ebre",
+      title: { en: "Getting the Apartment Ready and Following Up on a Review", fi: "Kodin valmistelua vieraille ja työnohjaajan hoputtamista", tr: "Evi Misafirlere Hazırlamak ve Danışmandan Geri Bildirim İstemek" },
+      summary: {
+        en: "We prepared the apartment for Pol and his brother's visit. I also followed up with Emilio because my pull request was still waiting for review.",
+        fi: "Valmistelimme asuntoa Polin ja hänen veljensä vierailua varten. Kyselin myös Emiliolta pull requestini tarkistuksen perään.",
+        tr: "Pol ve kardeşinin ziyareti için evi hazırladık. Pull request'im hâlâ incelenmediği için Emilio'dan da geri bildirim istedim."
+      },
+      paragraphs: {
+        en: [
+          "On Friday, the girls and I did a little tidying in preparation for the weekend. Our friend Pol and his brother were coming over on Saturday to cook a traditional Spanish potato omelette, tortilla de patatas, with us.",
+          "Work was a little quieter for me, as the pull request I had opened earlier still had not been reviewed. I eventually contacted our supervisor Emilio to ask about it. I need to move through the project step by step, and if an earlier stage is not reviewed and approved, I cannot really move on to the next one. After sending the message, it was a good time to switch into weekend mode and look forward to tomorrow's cooking!"
+        ],
+        fi: [
+          "Perjantaina valmistelimme tyttöjen kanssa asuntoa hieman viikonloppua varten, sillä lauantaina tuttavamme Pol ja hänen veljensä olivat tulossa meille kylään kokkaamaan perinteistä espanjalaista perunamunakasta eli tortilla de patatasia.",
+          "Työnteon osalta päivä oli omalta kohdaltani hieman rauhallisempi, sillä aiemmin tekemääni pull requestia ei ollut vieläkään tarkistettu. Otin lopulta yhteyttä työnohjaajaamme Emilioon ja kyselin sen perään. Minun täytyy edetä projektissa askel askeleelta, ja jos edellistä vaihetta ei tarkisteta ja hyväksytä, en oikein pääse jatkamaan seuraavaan kohtaan. Kun viesti oli laitettu eteenpäin, oli hyvä aika siirtyä viikonlopun viettoon ja jäädä odottelemaan huomisia kokkailuja!"
+        ],
+        tr: [
+          "Cuma günü kızlarla birlikte hafta sonu için evi biraz hazırladık. Arkadaşımız Pol ve kardeşi cumartesi günü bize gelip geleneksel İspanyol patatesli omleti tortilla de patatas yapacaktı.",
+          "Daha önce açtığım pull request hâlâ incelenmediği için iş açısından günüm biraz daha sakindi. Sonunda danışmanımız Emilio'ya ulaşıp durumu sordum. Projede adım adım ilerlemem gerekiyor; önceki aşama incelenip onaylanmadıkça bir sonraki aşamaya geçemiyorum. Mesajı gönderdikten sonra hafta sonuna geçip ertesi günkü yemek hazırlığını beklemek iyi geldi!"
+        ]
+      },
+      tags: ["internship", "programming", "daily life"], imageAlt: { en: "Illustrated placeholder for preparing the apartment for guests and waiting for a project review", fi: "Kuvituksellinen paikkamerkki asunnon valmistelusta vieraille ja projektin tarkistuksen odottelusta", tr: "Evi misafirlere hazırlamak ve proje incelemesini beklemek için temsili çizim" }
+    },
+    {
+      slug: "morning-pizzas-and-polishing-the-travel-journal", date: "2026-11-12", category: "Daily Life", location: "Móra d’Ebre",
+      title: { en: "Morning Pizzas, Website Improvements and a New Series", fi: "Aamupitsat, nettisivun hiomista ja uuden sarjan aloitusta", tr: "Sabah Pizzaları, Web Sitesini Geliştirme ve Yeni Bir Dizi" },
+      summary: {
+        en: "Noora and I picked up pizzas for breakfast. While waiting for feedback on my pull request, I worked on the travel journal website and helped the others.",
+        fi: "Kävimme Nooran kanssa hakemassa pitsat aamupalaksi. Pull requestin palautetta odotellessa jatkoin matkapäiväkirjan nettisivun parantamista ja autoin muita.",
+        tr: "Noora'yla kahvaltı için pizza aldık. Pull request'imle ilgili geri bildirimi beklerken seyahat günlüğü sitesini geliştirdim ve arkadaşlarıma yardım ettim."
+      },
+      paragraphs: {
+        en: [
+          "Thursday began deliciously: Noora and I went to the nearby Shai Kebab in the morning to pick up breakfast, and each of us got a pizza! It was a lovely, energising way to start the day.",
+          "I took things a little more slowly at work because my pull request from the day before was still waiting for review and feedback. Even so, I kept busy improving and polishing the travel journal website and helped the girls with their tasks whenever they needed me.",
+          "Once the work was put aside, the rest of the day was relaxed. I played for a while and started watching a new series."
+        ],
+        fi: [
+          "Torstai alkoi herkullisesti, kun kävimme Nooran kanssa aamulla hakemassa aamupalaa läheisestä Shai Kebab -paikasta. Jokaiselle meille lähti mukaan oma pitsa! Reipas aamun aloitus teki heti hyvää ja toi sopivasti virtaa päivään.",
+          "Otin työskentelyn suhteen tänään hieman rauhallisemmin, sillä edellisen päivän pull request odotti vielä tarkistusta ja palautetta. En kuitenkaan jäänyt täysin toimettomaksi, vaan jatkoin matkapäiväkirjan nettisivun parantamista ja viilaamista sekä autoin tyttöjä heidän työtehtävissään aina tarvittaessa.",
+          "Kun varsinaiset työjutut sai laitettua sivuun, loppupäivä kului rennoissa merkeissä. Pelasin hetken ja aloitin uuden sarjan katsomisen."
+        ],
+        tr: [
+          "Perşembe günü lezzetli başladı: Noora'yla sabah yakındaki Shai Kebab'a kahvaltı almaya gittik ve her birimize birer pizza aldık! Güne enerjik başlamak gerçekten iyi geldi.",
+          "Bir önceki gün açtığım pull request hâlâ inceleme ve geri bildirim beklediği için bugün iş konusunda biraz daha sakin ilerledim. Yine de boş durmadım; seyahat günlüğü web sitesini geliştirmeye ve düzenlemeye devam ettim, gerektiğinde kızların kendi işlerine de yardım ettim.",
+          "İşleri bir kenara bıraktıktan sonra günün geri kalanı rahat geçti. Bir süre oyun oynadım ve yeni bir diziye başladım."
+        ]
+      },
+      tags: ["daily life", "programming", "food"], imageAlt: { en: "Illustrated placeholder for breakfast pizzas and work on a travel journal website", fi: "Kuvituksellinen paikkamerkki aamupitsoista ja matkapäiväkirjan nettisivun kehittämisestä", tr: "Kahvaltı pizzaları ve seyahat günlüğü web sitesi çalışması için temsili çizim" }
+    },
+    {
+      slug: "data-pipeline-pr-and-plans-for-rasquera", date: "2026-11-11", category: "Internship", location: "Móra d’Ebre",
+      title: { en: "Finishing the Work, Opening a Pull Request and Planning Rasquera", fi: "Viimeistelyä, Pull Request ja suunnitelmia Rasqueraan", tr: "İşi Tamamlama, Pull Request Açma ve Rasquera Planları" },
+      summary: {
+        en: "I brought the data-pipeline reliability task to its final stage and opened a pull request for Emilio to review. We also started planning a visit to Eloi's hometown, Rasquera.",
+        fi: "Sain dataputken luotettavuustehtävän viimeistelyvaiheeseen ja avasin pull requestin Emilion tarkistettavaksi. Aloimme myös suunnitella vierailua Eloin kotikaupunkiin Rasqueraan.",
+        tr: "Veri hattının güvenilirliği görevini son aşamaya getirdim ve Emilio'nun incelemesi için pull request açtım. Ayrıca Eloi'nin memleketi Rasquera'ya bir ziyaret planlamaya başladık."
+      },
+      paragraphs: {
+        en: [
+          "Wednesday was a full workday, and I managed to bring my data-pipeline task (#4) to the final stage! Once the tests and code changes seemed to be in good shape, I opened a pull request on GitHub for Emilio to review. Then I waited to hear whether it could be approved as it was or needed a little more polishing.",
+          "Alongside work, we also talked with Eloi, a local friend, and started planning a visit to his hometown, Rasquera. It would be lovely to meet him and see another nearby place through a local's eyes!",
+          "After work, we kept the evening completely for ourselves and had a relaxed girls' night—the perfect way to clear our heads after a day of code and waiting for a review."
+        ],
+        fi: [
+          "Keskiviikko oli täysi työpäivä, ja sain sen aikana vietyä dataputkitehtäväni (#4) vihdoin viimeistelyvaiheeseen! Kun kaikki testit ja koodimuutokset tuntuivat olevan kohdillaan, avasin muutoksista Pull Requestin GitHubiin Emilion tarkistettavaksi. Jäin odottamaan hänen palautettaan siitä, meneekö kokonaisuus suoraan läpi vai vaatiiko se vielä pientä viilausta.",
+          "Työasioiden ohella juttelimme myös paikallisen tuttavamme Eloin kanssa ja aloimme suunnitella yhteistä vierailua hänen kotikaupunkiinsa Rasqueraan. Olisi todella kiva päästä tapaamaan ja näkemään taas uusi lähiseudun paikka paikallisen silmin!",
+          "Työpäivän päätteeksi rauhoitimme illan täysin itsellemme ja pidimme tyttöjen kesken rennon illanvieton. Se oli juuri sopiva tapa nollata ajatukset koodirivien ja tarkistusten odottelun jälkeen."
+        ],
+        tr: [
+          "Çarşamba tam bir iş günüydü ve veri hattı görevimi (#4) sonunda son aşamaya getirdim! Testler ve kod değişiklikleri hazır görünüyordu; bu yüzden Emilio'nun incelemesi için GitHub'da bir pull request açtım. Değişikliklerin doğrudan onaylanıp onaylanmayacağını ya da biraz daha düzenleme gerekip gerekmediğini öğrenmek için beklemeye başladım.",
+          "İşin yanı sıra yerel arkadaşımız Eloi'yle de sohbet ettik ve memleketi Rasquera'ya birlikte gitmeyi planlamaya başladık. Onu ziyaret etmek ve yakındaki başka bir yeri yerel birinin gözünden görmek çok güzel olurdu!",
+          "İş gününün ardından akşamı tamamen kendimize ayırdık ve kız kıza rahat bir akşam geçirdik. Kod satırları ve inceleme bekleyişinden sonra zihnimizi boşaltmak için tam da gereken şeydi."
+        ]
+      },
+      tags: ["internship", "programming", "travel"], imageAlt: { en: "Illustrated placeholder for completing a data-pipeline task and planning a visit to Rasquera", fi: "Kuvituksellinen paikkamerkki dataputkitehtävän viimeistelystä ja Rasqueran-vierailun suunnittelusta", tr: "Veri hattı görevini tamamlama ve Rasquera ziyareti planlama için temsili çizim" }
+    },
+    {
+      slug: "cafe-mercadona-and-data-pipeline-work", date: "2026-11-10", category: "Daily Life", location: "Móra d’Ebre",
+      title: { en: "A Morning Café, Our First Visit to Mercadona and Data-Pipeline Work", fi: "Aamukahvila, ensivisiitti Mercadonaan ja dataputken hiomista", tr: "Sabah Kafesi, Mercadona'ya İlk Ziyaret ve Veri Hattı Çalışması" },
+      summary: {
+        en: "We left home during the weekly cleaning, enjoyed coffee and hot chocolate at Free Man, and visited Móra d’Ebre's Mercadona for the first time.",
+        fi: "Lähdimme viikkosiivouksen alta Free Man -kahvilaan kaakaolle ja kahville ja kävimme ensimmäistä kertaa Móra d'Ebren Mercadonassa.",
+        tr: "Haftalık temizlik sırasında evden çıkıp Free Man'de kahve ve sıcak çikolata içtik, ardından Móra d’Ebre'deki Mercadona'ya ilk kez gittik."
+      },
+      paragraphs: {
+        en: [
+          "We got up early because it was time for the apartment's weekly cleaning again. We decided to head out well in advance so the cleaning could go smoothly without us getting in the way.",
+          "First, we went to the nearby Free Man café to enjoy the quiet morning atmosphere. The girls ordered warming hot chocolates, and I got a latte. After our café stop, we continued to Mercadona. We had never been to the one in Móra d’Ebre before! We wanted to make good use of our time and get the day's groceries at the same time.",
+          "When we got back to the apartment, Emilia took over the kitchen and cooked us a delicious tikka masala. After the meal, I continued where I had left off the day before, working on data-pipeline reliability (#4). I also got to practise and learn more Python while working through the code and test scripts.",
+          "Later in the evening, I played with my friends for a while. It was a nice change of pace after coding and made it easy to wind down at the end of the day."
+        ],
+        fi: [
+          "Heräsimme aamulla aikaisin, sillä asunnollamme oli taas viikkosiivouksen vuoro. Päätimme lähteä hyvissä ajoin pois jaloista, jotta siivous sujuisi mutkattomasti ilman, että olisimme tiellä.",
+          "Suuntasimme ensimmäiseksi läheiseen Free Man -kahvilaan nauttimaan aamun rauhallisesta tunnelmasta. Tytöt tilasivat lämmittävät kaakaot, ja minä otin itselleni latten. Kahvihetken jälkeen jatkoimme Mercadona-ruokakauppaan, sillä emme olleet käyneet Móra d'Ebren omassa Mercadonassa vielä kertaakaan! Halusimme käyttää aikamme järkevästi ja hoitaa samalla päivän ruokaostokset.",
+          "Kun palasimme asunnolle, Emilia otti keittiön haltuun ja kokkasi meille herkullisen tikka masalan. Hyvän ruoan jälkeen jatkoin siitä, mihin olin eilen jäänyt eli dataputken luotettavuuden varmistamisen (#4) parissa. Samalla tuli harjoiteltua ja opeteltua lisää Python-kieltä, kun pyörittelin ajatuksia koodin ja testiskriptien kanssa.",
+          "Myöhemmin illemmalla kävin vielä pelaamassa hetken kavereiden kanssa. Se tarjosi mukavaa vastapainoa koodaamiselle, ja rundin päätteeksi oli helppo rauhoittua."
+        ],
+        tr: [
+          "Sabah erkenden uyandık; çünkü evimizin haftalık temizlik günüydü. Temizlik rahatça yapılabilsin ve ayak altında olmayalım diye erkenden dışarı çıkmaya karar verdik.",
+          "Önce sabahın sakin atmosferinin tadını çıkarmak için yakındaki Free Man kafeye gittik. Kızlar iç ısıtan sıcak çikolatalar, ben de latte söyledim. Kahve molasından sonra Mercadona marketine geçtik; Móra d’Ebre'deki Mercadona'ya daha önce hiç gitmemiştik! Zamanı iyi değerlendirmek ve günlük alışverişimizi de halletmek istedik.",
+          "Daireye döndüğümüzde Emilia mutfağı devraldı ve bize nefis bir tikka masala yaptı. Güzel yemeğin ardından dünkü kaldığım yerden, veri hattının güvenilirliğini sağlama görevi (#4) üzerinde çalışmaya devam ettim. Kod ve test betikleri üzerinde uğraşırken Python pratiği yapıp daha fazlasını da öğrendim.",
+          "Akşamın ilerleyen saatlerinde arkadaşlarımla biraz oyun oynadım. Kodlamaya güzel bir mola oldu ve turun ardından günü sakin bir şekilde bitirmek kolaylaştı."
+        ]
+      },
+      tags: ["daily life", "programming", "food"], imageAlt: { en: "Illustrated placeholder for a café visit, grocery shopping and data-pipeline work", fi: "Kuvituksellinen paikkamerkki kahvilakäynnistä, ruokaostoksista ja dataputken parissa työskentelystä", tr: "Kafe ziyareti, market alışverişi ve veri hattı çalışması için temsili çizim" }
+    },
+    {
+      slug: "data-reliability-testing-dinner-and-barcelona-plans", date: "2026-11-09", category: "Internship", location: "Móra d’Ebre",
+      title: { en: "Data-Reliability Testing, Dinner Plans and Barcelona Sightseeing", fi: "Datan varmistamista, illallisen hakua ja Barcelonan nähtävyyksien suunnittelua", tr: "Veri Güvenilirliği Testleri, Akşam Yemeği ve Barselona Gezisi Planları" },
+      summary: {
+        en: "I began the data-pipeline reliability task (#4), testing how it handles full disks and interrupted connections. In the evening, we picked up dinner and planned our Barcelona sightseeing.",
+        fi: "Aloitin dataputken luotettavuustehtävän (#4) testaamalla, miten se toimii täyttyvällä levyllä ja katkeilevalla yhteydellä. Illalla haimme ruokaa ja suunnittelimme Barcelonan nähtävyyksiä.",
+        tr: "Veri hattı güvenilirliği görevine (#4) başlayıp dolu disk ve kesilen bağlantı senaryolarını test ettim. Akşam yemek almaya çıktık ve Barselona'da gezeceğimiz yerleri planladık."
+      },
+      paragraphs: {
+        en: [
+          "The new work week got properly underway! After successfully wrapping up our shared simulation task (#8) the previous day, I could finally begin a much bigger piece of work that was entirely my responsibility: ensuring the reliability of the data pipeline (“Never lose data again,” task #4) and its follow-up work.",
+          "My job is to make sure the training data collected by the robot stays completely safe, even during overnight runs, and that no files disappear if the disk fills up or the connection drops. I started by testing the entire data-transfer chain—uploading, saving and deleting only after confirmation—in a safe test environment. I deliberately tried to break it by filling the test disk and interrupting the connection. I am also building reports for episodes that have not been confirmed. Later, the work will expand to recovering failed runs, automatically monitoring overnight runs and sending alerts, and eventually publishing finished, real robot data to Hugging Face.",
+          "The work and testing made for a long day, so it was lovely to head out with the girls to pick up food for dinner. On the way back, we ran into the familiar little cat that wanders around our neighbourhood again! We stopped to pet it and spent a little while making a new furry friend before continuing home.",
+          "After dinner, we arranged and booked a meeting with our supervisor Emilio so we could go over the next steps. Before bed, the girls and I returned to our travel plans and looked for more interesting sights and places we definitely want to visit on our upcoming trip to Barcelona."
+        ],
+        fi: [
+          "Uusi työviikko lähti käyntiin toden teolla! Koska sain edellisenä päivänä yhteisen simulaatiotehtävän (#8) onnistuneesti pakettiin, pääsin vihdoin aloittamaan kokonaan omalle vastuulleni annetun isomman kokonaisuuden: dataputken luotettavuuden varmistamisen (*Never lose data again* -tehtävä #4) sekä siihen liittyvät jatkovaiheet.",
+          "Käytännössä vastuullani on varmistaa, että robotin keräämä opetusdata pysyy täysin turvassa myös yön yli kestävissä ajoissa, eikä yksikään tiedosto katoa, vaikka levytila täyttyisi tai yhteys pätkisi. Aloitin testaamalla koko tiedonsiirtoketjua (lähetys, tallennus ja vahvistuksen jälkeinen poisto) turvallisessa testiympäristössä ja yrittämällä rikkoa sen tahallani muun muassa täyttämällä testilevyn tai katkaisemalla yhteyden. Lisäksi rakennan raportointia vahvistamatta jääneille episodeille. Jatkossa kokonaisuus laajenee epäonnistuneiden ajojen talteenottoon, yön yli kestävien ajojen automaattiseen valvontaan ja hälytyksiin sekä lopulta valmiin, oikean robottidatan julkaisemiseen Hugging Face -alustalle.",
+          "Päivä venyi koodin ja testien parissa melko pitkäksi, joten töiden päätteeksi oli ihana lähteä tyttöjen kanssa ulos hakemaan ruokaa illallista varten. Paluumatkalla törmäsimme taas lähialueellamme liikkuvaan tuttuun pikkukissaan! Pysähdyimme silittelemään sitä ja vietimme hetken rapsutellen uutta karvaista kaveriamme ennen kuin jatkoimme matkaa kotiin.",
+          "Kun olimme syöneet illallisen, sovimme ja varasimme palaverin työnohjaajamme Emilion kanssa, jotta pääsemme käymään läpi seuraavia askeleita. Ennen nukkumaanmenoa sukelsimme vielä tyttöjen kanssa matkasuunnitelmien pariin ja etsimme lisää mielenkiintoisia nähtävyyksiä ja paikkoja, joissa haluamme ehdottomasti käydä tulevalla Barcelonan-reissullamme."
+        ],
+        tr: [
+          "Yeni çalışma haftası gerçekten başladı! Bir önceki gün ortak simülasyon görevini (#8) başarıyla tamamladığım için sonunda tamamen benim sorumluluğumda olan daha büyük bir işe başlayabildim: veri hattının güvenilirliğini sağlamak (“Never lose data again” görevi #4) ve bunun devamındaki işleri yürütmek.",
+          "Sorumluluğum, robotun topladığı eğitim verilerinin gece boyunca süren çalışmalarda bile güvende kalmasını ve disk dolsa ya da bağlantı kesilse bile hiçbir dosyanın kaybolmamasını sağlamak. İlk olarak güvenli bir test ortamında tüm veri aktarım zincirini (yükleme, kaydetme ve yalnızca onaydan sonra silme) test etmeye başladım. Test diskini doldurup bağlantıyı kesmek gibi yöntemlerle sistemi bilerek bozmaya çalıştım. Ayrıca onaylanmamış bölümler için raporlama geliştiriyorum. İleride bu çalışma başarısız koşuların kurtarılmasını, gece boyunca süren koşuların otomatik izlenmesini ve uyarı gönderilmesini, son aşamada da tamamlanmış gerçek robot verilerinin Hugging Face'te yayımlanmasını kapsayacak.",
+          "Kod ve testlerle geçen gün oldukça uzundu; bu yüzden iş bitince kızlarla akşam yemeği almak için dışarı çıkmak çok iyi geldi. Dönüş yolunda mahallemizde dolaşan tanıdık minik kediyle yine karşılaştık! Eve dönmeden önce durup onu sevdik ve yeni tüylü arkadaşımızla biraz vakit geçirdik.",
+          "Akşam yemeğimizi yedikten sonra sonraki adımları konuşmak için danışmanımız Emilio'yla bir toplantı ayarlayıp takvime ekledik. Uyumadan önce kızlarla seyahat planlarına geri döndük ve yakında yapacağımız Barselona gezisinde mutlaka görmek istediğimiz yeni yerleri ve ilgi çekici noktaları araştırdık."
+        ]
+      },
+      tags: ["internship", "programming", "daily life", "travel"], imageAlt: { en: "Illustrated placeholder for data-pipeline reliability testing and Barcelona trip planning", fi: "Kuvituksellinen paikkamerkki dataputken luotettavuuden testaamisesta ja Barcelonan-matkan suunnittelusta", tr: "Veri hattı güvenilirliği testleri ve Barselona gezisi planlaması için temsili çizim" }
+    },
+    {
       slug: "breakthrough-successful-model-training-and-barcelona-bookings", date: "2026-11-08", category: "Internship", location: "Móra d’Ebre", image: "8_marras.jpg",
       title: { en: "A Breakthrough, Successful Model Training and Barcelona Bookings", fi: "Läpimurto, onnistunut mallikoulutus ja Barcelonan reissun varaukset", tr: "Atılım, başarılı model eğitimi ve Barselona rezervasyonları" },
       summary: {
