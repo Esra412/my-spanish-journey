@@ -7,7 +7,7 @@ window.JOURNEY_CONTENT = {
   },
   posts: [
     {
-      slug: "rest-recovery-meeting-and-evening-walk", date: "2026-11-16", category: "Daily Life", location: "Móra d’Ebre",
+      slug: "rest-recovery-meeting-and-evening-walk", date: "2026-11-16", category: "Daily Life", location: "Móra d’Ebre", image: "16_marraskuu.jpg",
       title: { en: "Recovery after the weekend and a meeting with Emilio", fi: "Palautumista viikonlopusta, palaverin sopimista ja iltalenkki", tr: "Hafta sonundan sonraki dinlenme, toplantı planlama ve akşam yürüyüşü" },
       summary: {
         en: "After the energetic weekend and visit to Rasquera, we arranged a meeting with Emilio and took a brisk evening walk.",
@@ -33,10 +33,10 @@ window.JOURNEY_CONTENT = {
           "Akşam kızlarla birlikte temiz hava almak için canlı bir yürüyüşe çıktık."
         ]
       },
-      tags: ["daily life", "rest"], imageAlt: { en: "Illustrated placeholder for a recovery day and evening walk", fi: "Kuvituksellinen paikkamerkki palautumispäivästä ja iltalenkistä", tr: "Dinlenme günü ve akşam yürüyüşü için temsili çizim" }
+      tags: ["daily life", "rest"], imageAlt: { en: "Photo from the November 16, 2026 journal entry", fi: "Valokuva 16. marraskuuta 2026 päiväkirjamerkinnästä", tr: "16 Kasım 2026 günlük kaydından fotoğraf" }
     },
     {
-      slug: "coding-surprise-and-miravet-evening-trip", date: "2026-11-17", category: "Experiences", location: "Móra d’Ebre · Miravet",
+      slug: "coding-surprise-and-miravet-evening-trip", date: "2026-11-17", category: "Experiences", location: "Móra d’Ebre · Miravet", image: "17_marraskuu.jpg",
       title: { en: "A Surprise at Work and an Evening in Historic Miravet", fi: "Yllätyskäänne koodauksessa ja iltaretki historialliseen Miravetiin", tr: "Kodlamada sürpriz bir gelişme ve tarihi Miravet'te akşam gezisi" },
       summary: {
         en: "We discovered that Pere's code was already on a separate project base and began rebuilding Task 4 from the correct base before visiting Miravet.",
@@ -84,10 +84,10 @@ window.JOURNEY_CONTENT = {
           "Gezi sonrası Móra d'Ebre'deki evimize dönüp hareketli günü iyi bir ruh haliyle tamamladık."
         ]
       },
-      tags: ["work in progress", "culture", "travel"], imageAlt: { en: "Illustrated placeholder for Miravet Castle and the evening trip", fi: "Kuvituksellinen paikkamerkki Miravetin linnasta ja iltaretkeä varten", tr: "Miravet Kalesi ve akşam gezisi için temsili çizim" }
+      tags: ["work in progress", "culture", "travel"], imageAlt: { en: "Photo from the November 17, 2026 journal entry", fi: "Valokuva 17. marraskuuta 2026 päiväkirjamerkinnästä", tr: "17 Kasım 2026 günlük kaydından fotoğraf" }
     },
     {
-      slug: "full-day-on-peres-code-base", date: "2026-11-18", category: "Internship", location: "Móra d’Ebre",
+      slug: "full-day-on-peres-code-base", date: "2026-11-18", category: "Internship", location: "Móra d’Ebre", image: "18_marraskuu.jpg",
       title: { en: "A Full Day Working on Pere's Code Base", fi: "Koko päivä koodin ja Peren pohjan parissa", tr: "Pere'nin Kod Temeli Üzerinde Bütün Gün Çalışmak" },
       summary: {
         en: "I studied Pere's code and worked throughout the day on the data pipeline and backup changes for Task 4.",
@@ -116,10 +116,10 @@ window.JOURNEY_CONTENT = {
           "Akşam hafif bir ara verip yemek yedikten sonra ertesi güne hazırlık amacıyla uykuya gittik."
         ]
       },
-      tags: ["work in progress", "data pipeline", "backups"], imageAlt: { en: "Illustrated placeholder for a full day coding on Pere's code base", fi: "Kuvituksellinen paikkamerkki koko päivän koodauksesta Peren pohjan parissa", tr: "Pere'nin kod temeli üzerinde bütün gün kodlama için temsili çizim" }
+      tags: ["work in progress", "data pipeline", "backups"], imageAlt: { en: "Photo from the November 18, 2026 journal entry", fi: "Valokuva 18. marraskuuta 2026 päiväkirjamerkinnästä", tr: "18 Kasım 2026 günlük kaydından fotoğraf" }
     },
     {
-      slug: "long-workday-packing-for-barcelona", date: "2026-11-19", category: "Travel", location: "Móra d’Ebre · Barcelona",
+      slug: "long-workday-packing-for-barcelona", date: "2026-11-19", category: "Travel", location: "Móra d’Ebre · Barcelona", image: "19_marraskuu.jpg",
       title: { en: "A Long Workday and Packing for Barcelona", fi: "Pitkä työpäivä ja pakkaamista Barcelonaa varten", tr: "Uzun Bir İş Günü ve Barselona İçin Hazırlık" },
       summary: {
         en: "I spent a long day refining the data pipeline, then we shopped and packed for the Barcelona trip from 20 to 23 November.",
@@ -153,10 +153,10 @@ window.JOURNEY_CONTENT = {
           "Gezi için güç toplamaya uykuya gittik."
         ]
       },
-      tags: ["work in progress", "Barcelona", "packing"], imageAlt: { en: "Illustrated placeholder for packing and preparing for a Barcelona trip", fi: "Kuvituksellinen paikkamerkki pakkaamisesta ja Barcelona-matkan valmisteluista", tr: "Barselona gezisi için hazırlık ve bavul düzenleme için temsili çizim" }
+      tags: ["work in progress", "Barcelona", "packing"], imageAlt: { en: "Photo from the November 19, 2026 journal entry", fi: "Valokuva 19. marraskuuta 2026 päiväkirjamerkinnästä", tr: "19 Kasım 2026 günlük kaydından fotoğraf" }
     },
     {
-      slug: "delayed-train-first-barcelona-day", date: "2026-11-20", category: "Travel", location: "Móra d’Ebre · Barcelona",
+      slug: "delayed-train-first-barcelona-day", date: "2026-11-20", category: "Travel", location: "Móra d’Ebre · Barcelona", image: "20_marraskuu.jpg",
       title: { en: "A Delayed Train and the First Night in Barcelona", fi: "Odottamaton lähtö Barcelonaan ja ensimmäinen yö", tr: "Geciken Tren ve Barselona'daki İlk Gece" },
       summary: {
         en: "We left for Barcelona, waited through changing train information and eventually caught the delayed train, then visited the office and settled into our Airbnb.",
@@ -183,10 +183,10 @@ window.JOURNEY_CONTENT = {
           "İşten sonra Airbnb'ye yürüdük ve yol boyunca etkileyici mimari yapıları beğendik. Vardığımızda bavullarımızı indirdik ve biraz dinlendik. Kısa süre sonra çevreyi keşfetmek için mahallede küçük bir yürüyüşe çıktık. Eve döndüğümüzde, önümüzdeki Barselona günleri için şarj olmak adına uyuma zamanıydı."
         ]
       },
-      tags: ["Barcelona", "train", "Airbnb"], imageAlt: { en: "Illustrated placeholder for the delayed train and first day in Barcelona", fi: "Kuvituksellinen paikkamerkki junaviivästyksestä ja Barcelonan ensimmäisestä päivästä", tr: "Geciken tren ve Barselona'nın ilk günü için temsili çizim" }
+      tags: ["Barcelona", "train", "Airbnb"], imageAlt: { en: "Photo from the November 20, 2026 journal entry", fi: "Valokuva 20. marraskuuta 2026 päiväkirjamerkinnästä", tr: "20 Kasım 2026 günlük kaydından fotoğraf" }
     },
     {
-      slug: "street-procession-banksy-and-sagrada-familia", date: "2026-11-21", category: "Experiences", location: "Barcelona",
+      slug: "street-procession-banksy-and-sagrada-familia", date: "2026-11-21", category: "Experiences", location: "Barcelona", image: "21_marraskuu.jpg",
       title: { en: "Street Processions, Banksy and the Wonder of Sagrada Família", fi: "Katukulkueita, Banksyn taidetta ja Sagrada Famílian lumoa", tr: "Sokak Alayları, Banksy ve Sagrada Família Harikası" },
       summary: {
         en: "We explored Barcelona's streets, saw a Catalan cercavila and a protest, visited the Banksy Museum and ended the day at Sagrada Família.",
@@ -218,10 +218,10 @@ window.JOURNEY_CONTENT = {
           "Uzun günü McDonald's'ta tanıdık bir yemek yiyerek bitirdik ve yorgun ama unutulmaz anılarla dolu olarak Airbnb'ye döndük."
         ]
       },
-      tags: ["Banksy", "Sagrada Família", "Catalan culture"], imageAlt: { en: "Illustrated placeholder for Barcelona streets, Banksy and Sagrada Família", fi: "Kuvituksellinen paikkamerkki Barcelonan kaduista, Banksystä ja Sagrada Famíliasta", tr: "Barselona sokakları, Banksy ve Sagrada Família için temsili çizim" }
+      tags: ["Banksy", "Sagrada Família", "Catalan culture"], imageAlt: { en: "Photo from the November 21, 2026 journal entry", fi: "Valokuva 21. marraskuuta 2026 päiväkirjamerkinnästä", tr: "21 Kasım 2026 günlük kaydından fotoğraf" }
     },
     {
-      slug: "museums-personal-time-and-turkish-food", date: "2026-11-22", category: "Daily Life", location: "Barcelona",
+      slug: "museums-personal-time-and-turkish-food", date: "2026-11-22", category: "Daily Life", location: "Barcelona", image: "22_marraskuu.jpg",
       title: { en: "Museums, Personal Time and Turkish Flavours in Barcelona", fi: "Museokierroksia, omaa aikaa ja turkkilaisia herkkuja Barcelonassa", tr: "Barselona'da Müze Turu, Kişisel Zaman ve Türk Lezzetleri" },
       summary: {
         en: "We explored shops and museums, took some time apart in the afternoon and ended the day with Turkish food and a relaxed evening together.",
@@ -250,10 +250,10 @@ window.JOURNEY_CONTENT = {
           "Akşam herkes ayrı maceralarından Airbnb'ye döndü ve günün hikâyelerini paylaşınca bizi Móra d'Ebre'e dönüş hazırlığı bekliyordu."
         ]
       },
-      tags: ["museums", "personal time", "Turkish food"], imageAlt: { en: "Illustrated placeholder for museums and Turkish food in Barcelona", fi: "Kuvituksellinen paikkamerkki museoista ja turkkilaisesta ruoasta Barcelonassa", tr: "Barselona'daki müzeler ve Türk yemekleri için temsili çizim" }
+      tags: ["museums", "personal time", "Turkish food"], imageAlt: { en: "Photo from the November 22, 2026 journal entry", fi: "Valokuva 22. marraskuuta 2026 päiväkirjamerkinnästä", tr: "22 Kasım 2026 günlük kaydından fotoğraf" }
     },
     {
-      slug: "last-barcelona-day-pigeons-and-return-trip", date: "2026-11-23", category: "Travel", location: "Barcelona · Móra la Nova · Móra d’Ebre",
+      slug: "last-barcelona-day-pigeons-and-return-trip", date: "2026-11-23", category: "Travel", location: "Barcelona · Móra la Nova · Móra d’Ebre", image: "23_marraskuu.jpg",
       title: { en: "The Last Day in Barcelona, Pigeons and an Eventful Return", fi: "Viimeinen päivä Barcelonassa, pulukuvia ja tapahtumarikas paluumatka", tr: "Barselona'daki Son Gün, Güvercinler ve Hareketli Dönüş" },
       summary: {
         en: "We worked, shopped and took memorable pigeon photos before a train argument and a warm ride home from Móra la Nova.",
@@ -282,10 +282,316 @@ window.JOURNEY_CONTENT = {
           "Olay dışında yolculuk iyi geçti. Móra la Nova istasyonunda arkadaşımız Pol ve annesi bizi karşılamaya gelmişti. Bizi doğrudan Móra d'Ebre'deki evin kapısına bıraktılar."
         ]
       },
-      tags: ["Barcelona", "shopping", "pigeons", "return journey"], imageAlt: { en: "Illustrated placeholder for the last day in Barcelona and return journey", fi: "Kuvituksellinen paikkamerkki Barcelonan viimeisestä päivästä ja paluumatkasta", tr: "Barselona'daki son gün ve dönüş yolculuğu için temsili çizim" }
+      tags: ["Barcelona", "shopping", "pigeons", "return journey"], imageAlt: { en: "Photo from the November 23, 2026 journal entry", fi: "Valokuva 23. marraskuuta 2026 päiväkirjamerkinnästä", tr: "23 Kasım 2026 günlük kaydından fotoğraf" }
     },
     {
-      slug: "rasquera-history-catalan-culture-and-local-friends", date: "2026-11-15", category: "Travel", location: "Rasquera",
+      slug: "monitoring-system-first-version-and-ntfy", date: "2026-12-06", category: "Internship", location: "Móra d’Ebre",
+      title: {
+        en: "Clear Team Answers, Ntfy Alerts and the First Monitoring Version",
+        fi: "Selkeät vastaukset tiimiltä, ntfy-hälytykset toimintaan ja valvontaskriptin ensimmäinen versio",
+        tr: "Ekibden Açık Yanıtlar, Ntfy Uyarıları ve İlk İzleme Versiyonu"
+      },
+      summary: {
+        en: "I received the complete monitoring requirements, tested ntfy notifications and built the first read-only Jetson and data-machine monitoring version.",
+        fi: "Sain tiimiltä selkeät ohjeet, testasin ntfy-ilmoitukset ja rakensin valvontatyökalun ensimmäisen version robotille ja datakoneelle.",
+        tr: "İzleme sistemi için ayrıntılı talimatları aldım, ntfy bildirimlerini test ettim ve Jetson ile veri makinesi için ilk sürümü geliştirdim."
+      },
+      paragraphs: {
+        en: ["Sunday began by checking the answers to my Task 6 questions. The team and Emilio provided clear requirements: ntfy would be used for push notifications through the team's own server and my test channel was ready.", "The tool must remain read-only, run safely once a minute, avoid duplicate alerts and detect a crashed or stuck run with no clear completion marker.", "I tested ntfy first and saw a notification arrive directly on my phone. I then built the first monitoring version, with separate Jetson and data-machine monitoring states.", "Jetson monitoring tracks run logs, episode status, grabber temperature and disk usage. It alerts for stopped or stuck runs, repeated failures and overheating. Data-machine monitoring tracks incoming runs, transfer status, disk usage and whether successful demonstrations are arriving as expected.", "I added a comprehensive test suite, opened a Pull Request and sent a few remaining clarification questions about limits, example structures and installation."],
+        fi: [
+          "Sunnuntaiaamu käynnistyi heti tarkistamalla, oliko tiimiltä ja Emiliolta tullut vastauksia aiemmin lähettämiini #6-tehtävää koskeviin kysymyksiin – ja ilokseni vastaus oli saapunut! Sain kattavat ja todella selkeät ohjeet koko yöajojen valvontajärjestelmän toteutukseen: hälytykset hoidetaan tiimin omalla ntfy-push-ilmoituspalvelimella, ja oma testikanavani oli jo valmiiksi pystytetty kokeiluja varten.",
+          "Ohjeissa korostettiin myös sitä, että valvontatyökalu tulee rakentaa puhtaasti lukevaksi (ei kirjoita tai muuta varsinaisia ajotiedostoja), sen tulee toimia turvallisesti minuutin välein ilman turhia tuplahälytyksiä ja sen täytyy tunnistaa myös tilanteet, joissa ajo kaatuu tai jumittuu kesken ilman varsinaista lopetusmerkintää.",
+          "Tartuin heti innoissani toimeen ja testasin ensimmäisenä ntfy-yhteyden toimivuuden – ja oli todella siistiä nähdä, kun testi-ilmoitus ponnahti suoraan omaan puhelimeeni! Sen jälkeen sukelsin koodin pariin ja rakensin valvontatyökalun ensimmäisen version, joka kattaa kaksi erillistä valvontatilaa:",
+          "• Robotin puolen (Jetson) seuranta: Tarkkailee ajolokeja, episodien tiloja, tarttujan lämpötilaa ja levytilaa, ja hälyttää heti esimerkiksi ajon pysähtymisestä, jumiutumisesta, peräkkäisistä epäonnistumisista tai laitteen ylikuumenemisesta.",
+          "• Datakoneen seuranta: Seuraa saapuvia suorituksia, tiedonsiirron tilaa ja levytilaa sekä varmistaa, että uusia onnistuneita demonstraatioita kertyy odotetusti.",
+          "Kirjoitin ratkaisulle myös kattavan testisarjan, avasin muutoksista uuden Pull Requestin tiimille ja laitoin samalla perään vielä muutaman tarkentavan varmistuskysymyksen muun muassa aikarajoista, esimerkkirakenteista ja asennustavasta. Todella tehokas ja aikaansaava sunnuntai!"
+        ]
+      },
+      tags: ["monitoring", "ntfy", "Pull Request", "testing"], imageAlt: { en: "Illustrated placeholder for the overnight monitoring system", fi: "Kuvituksellinen paikkamerkki yöajojen valvontajärjestelmälle", tr: "Gece izleme sistemi için temsili çizim" }
+    },
+    {
+      slug: "late-sleep-and-evening-at-iqrash-home", date: "2026-12-05", category: "Daily Life", location: "Móra d’Ebre", image: "5_joulukuu.jpg",
+      title: {
+        en: "A Late Start and a Relaxed Evening with Friends",
+        fi: "Pitkät unet ja rentoa illanviettoa ystävien luona",
+        tr: "Geç Kalkış ve Arkadaşlarla Rahat Bir Akşam"
+      },
+      summary: {
+        en: "A rare late start led into an evening of gaming and hanging out with Iqrash and Darian.",
+        fi: "Nukuin pitkään ja vietin lauantai-illan Iqrashin, Darianin ja tyttöjen kanssa pelaillen ja yhdessä hengaillen.",
+        tr: "Nadir görülen geç kalkışın ardından Iqrash ve Darian ile oyun ve sohbet dolu bir akşam oldu."
+      },
+      paragraphs: {
+        en: ["Saturday began unusually late after I slept through nearly the whole afternoon to catch up on rest.", "Once the girls and I were ready, we went to Iqrash's apartment for the planned evening. Darian was there too, and the evening passed in a relaxed and fun atmosphere with gaming, conversation and laughter."],
+        fi: [
+          "Lauantai lähti minun osaltani käyntiin aivan poikkeuksellisen myöhään, sillä nukuin univelkoja pois oikein kunnolla ja heräsin kirjaimellisesti vasta melkein illalla! Voidaankin siis suoraan sanoa, että päivä alkoi suoraan illanvietolla.",
+          "Kun saimme itsemme valmiiksi, suuntasimme tyttöjen kanssa kaverimme Iqrashin kämpälle viettämään yhdessä sovittua iltaa. Paikan päällä meitä odotti mukava yllätys, sillä myös aiemmilta illanvietoiltamme tuttu Darian oli tullut paikalle. Ilta kului todella rennoissa ja hauskoissa tunnelmissa yhdessä hengaillen, pelaten ja nauraen – täydellinen tapa viettää lauantai-iltaa hyvässä porukassa!"
+        ]
+      },
+      tags: ["daily life", "friends", "gaming"], imageAlt: { en: "Photo from the December 5, 2026 journal entry", fi: "Valokuva 5. joulukuuta 2026 päiväkirjamerkinnästä", tr: "5 Aralık 2026 günlük kaydından fotoğraf" }
+    },
+    {
+      slug: "blog-update-and-last-days-planning", date: "2026-12-04", category: "Daily Life", location: "Móra d’Ebre", image: "4_joulukuu.jpg",
+      title: {
+        en: "Blog Updates, Last-Day Planning and a Game Night",
+        fi: "Matkablogin päivitystä, viimeisten päivien suunnittelua ja huomisen peli-illan odotusta",
+        tr: "Blog Güncellemesi, Son Gün Planları ve Ertesi Gün İçin Oyun Gecesi"
+      },
+      summary: {
+        en: "I updated the travel blog, began reflecting on the approaching final days and planned a visit to Iqrash for GTA 6.",
+        fi: "Päivitin matkablogia, suunnittelin Espanjan viimeisiä päiviä ja odotin innolla peli-iltaa Iqrashin luona.",
+        tr: "Blogu güncelledim, yaklaşan son günleri planlamaya başladım ve Iqrash'a GTA 6 oynamaya gitmeye karar verdik."
+      },
+      paragraphs: {
+        en: ["Friday was a calm day spent updating the travel blog and keeping its notes and memories current.", "As the exchange days are passing quickly, I began planning what remains to experience in Móra d’Ebre and Barcelona.", "We also arranged to visit Iqrash the following evening to play GTA 6 and spend time together."],
+        fi: [
+          "Perjantai oli kokonaisuudessaan mukavan rauhallinen päivä. Käytin aikaa tämän oman matkablogisivustoni päivittämiseen, jotta kaikki reissun kuulumiset ja merkinnät pysyvät ajan tasalla. Samalla huomasin jo hieman haikeana, kuinka nopeasti aika on kulunut, ja aloin jo vähän suunnitella, mitä kaikkea haluaisin vielä tehdä ja kokea viimeisinä päivinä täällä Espanjassa sekä vielä ennen lähtöä Barcelonassa.",
+          "Päivän aikana suunnittelimme tyttöjen kanssa myös huomista ohjelmaa, sillä kaverimme Iqrash oli pyytänyt meidät vierailemaan hänen kämpälleen, jotta voisimme pelata yhdessä GTA 6:ta ja vain hengailla rennosti hyvässä seurassa. Rauhallinen päivä päättyi mukavissa tunnelmissa huomista peli-iltaa ja viikonloppua odotellen!"
+        ]
+      },
+      tags: ["blog", "planning", "friends", "gaming"], imageAlt: { en: "Photo from the December 4, 2026 journal entry", fi: "Valokuva 4. joulukuuta 2026 päiväkirjamerkinnästä", tr: "4 Aralık 2026 günlük kaydından fotoğraf" }
+    },
+    {
+      slug: "rest-day-book-reading-and-mora-debre-cafes", date: "2026-12-03", category: "Daily Life", location: "Móra d’Ebre", image: "3_joulukuu.jpg",
+      title: {
+        en: "A Rest Day, Reading and New Cafes in Móra d’Ebre",
+        fi: "Rauhallinen välipäivä, kirjan lukemista ja uusia kahviloita Móra d'Ebressä",
+        tr: "Dinlenme Günü, Kitap Okuma ve Móra d'Ebre'de Yeni Kafeler"
+      },
+      summary: {
+        en: "While waiting for answers about Task 6, I spent the day gaming, reading and exploring local cafes.",
+        fi: "Odotin tiimin vastauksia #6-tehtävään ja vietin rauhallisen päivän pelaillen, lukien ja uusia kahviloita tutkien.",
+        tr: "6. görevle ilgili ekip yanıtlarını beklerken oyun oynadım, kitap okudum ve yeni kafeler keşfettim."
+      },
+      paragraphs: {
+        en: ["Thursday was completely relaxed because the team had not yet answered the clarification questions about Task 6.", "It made no sense to begin implementation before those decisions were clear, so I used the extra time to game and read a book.", "In the afternoon we walked to explore more of Móra d’Ebre's cafes and enjoyed the local atmosphere."]
+        ,
+        fi: [
+          "Torstai kului kokonaisuudessaan todella rauhallisissa merkeissä, sillä tiimi ei ollut vielä ehtinyt vastata eilen lähettämiini tarkentaviin kysymyksiin #6-tehtävästä. Koska toteutusta ei kannattanut lähteä viemään eteenpäin ennen vastausten saamista, hyödynsin ylimääräisen ajan rentoutumiseen ja omista harrastuksista nauttimiseen.",
+          "Päivän aikana minulle jäi hyvin aikaa pelaamiselle ja kirjan lukemiselle, mikä teki todella hyvää. Iltapäivällä lähdimme vielä tyttöjen kanssa ulos kävelylle tutkimaan Móra d'Ebren muita kahviloita ja nauttimaan paikallisesta tunnelmasta. Leppoisa ja kiireetön päivä latasi taas akut mukavasti tulevaa varten!"
+        ],
+        tr: ["Perşembe günü tamamen rahat geçti; ekip henüz 6. görevle ilgili sorularımıza yanıt vermemişti.", "Yanıtları almadan uygulamaya başlamak mantıklı değildi, bu yüzden fazladan zamanı oyun ve kitap okumaya ayırdım.", "Öğleden sonra kızlarla birlikte Móra d'Ebre'deki diğer kafeleri keşfetmeye çıktık."]
+      },
+      tags: ["rest", "reading", "gaming", "cafes"], imageAlt: { en: "Photo from the December 3, 2026 journal entry", fi: "Valokuva 3. joulukuuta 2026 päiväkirjamerkinnästä", tr: "3 Aralık 2026 günlük kaydından fotoğraf" }
+    },
+    {
+      slug: "task-six-planning-and-overnight-monitoring", date: "2026-12-02", category: "Internship", location: "Móra d’Ebre", image: "2_joulukuu.jpg",
+      title: {
+        en: "Starting Task 6 and Planning Overnight Run Monitoring",
+        fi: "Uuden #6-tehtävän pariin ja yöajojen seurannan suunnittelua",
+        tr: "Yeni 6. Görev ve Gece Çalışması İzleme Planlaması"
+      },
+      summary: {
+        en: "Task 6 required detection of stuck or failing overnight runs and a status page for episodes, success rate, disk and temperature.",
+        fi: "Aloin suunnitella järjestelmää, joka valvoo robotin yöajoja, hälyttää pysähtyneistä ajoista ja näyttää tärkeät tilatiedot.",
+        tr: "Görev, gece boyunca takılı kalan veya art arda başarısız olan çalışmaları tespit etmeyi ve tek sayfada durum bilgisi göstermeyi amaçlıyordu."
+      },
+      paragraphs: {
+        en: ["Wednesday began with the next project challenge: Task 6, Overnight Run Monitoring. The system must alert when no episodes are created for too long or when too many failures occur, and it needs a status page showing episodes, success rate, disk space and grabber temperature.", "I studied Task 6 and the existing run scripts, particularly how to detect stopping and stuck states reliably.", "Before implementation, I asked the team which notification channel to use, whether an account or server already existed and whether the scripts could run on the Jetson and data machine.", "I sent the questions to Emilio and continued researching and planning the most reliable and secure design."]
+        ,
+        fi: [
+          "Keskiviikkoaamu lähti käyntiin sukeltamalla seuraavan projektikokonaisuuden, #6-tehtävän (Overnight run monitoring), pariin. Tehtävän tavoitteena on rakentaa järjestelmä, joka valvoo robotin yöllisiä ajoja: sen tulee havaita, jos ajo pysähtyy jumiin (uusia episodeja ei synny määrätyn ajan sisällä) tai jos peräkkäisiä epäonnistumisia kertyy liikaa, ja lähettää tästä heti hälytys sen sijaan, että tilanne huomataan vasta seuraavana aamuna. Lisäksi kokonaisuuteen kuuluu pieni tilasivu (status page), josta näkee yhdellä silmäyksellä yön aikana kertyneet episodit, onnistumisprosentin, levytilan sekä tarttujan lämpötilan.",
+          "Aloin tutkia tehtävänantoa ja olemassa olevia ajoskriptejä tarkemmin saadakseni selville, miten ajon pysähtymisen tai virheet pystyvät tunnistamaan luotettavimmin. Tutkimuksen pohjalta minulle nousi esiin muutama tärkeä tarkentava kysymys ennen varsinaista toteutusta, muun muassa siitä, mitä kanavaa pitkin (esimerkiksi sähköposti vai viestisovellus) hälytykset halutaan lähettää, onko tiimillä jo valmis tili tai palvelin sitä varten sekä voiko kevyitä valvontaskriptejä ajaa suoraan sekä robotin laitteella (Jetsonilla) että datakoneella.",
+          "Laitoin nämä kysymykset selkeästi tiimille ja työnohjaajalle eteenpäin, ja loppupäivän jatkoin vielä vaihtoehtojen tutkimista ja suunnittelua siitä, miten kokonaisuuden saisi toteutettua mahdollisimman fiksusti ja toimintavarmasti!"
+        ],
+        tr: ["Çarşamba günü 6. görev olan Gece Çalışması İzleme ile başladı. Sistem, uzun süre yeni bölüm oluşmazsa veya çok fazla art arda hata olursa uyarı vermeli ve tek sayfada bölüm, başarı oranı, disk ve sıcaklık bilgisi göstermeliydi.", "Görev metnini ve mevcut çalışma betiklerini inceleyip duruş ve takılma durumlarını güvenilir şekilde nasıl algılayacağımı araştırdım.", "Uygulamadan önce bildirim kanalı, mevcut hesap veya sunucu ve betiklerin Jetson ile veri makinesinde çalışıp çalışmayacağı hakkında sorular gönderdim.", "Soruları ekibe ve Emilio'ya iletiyip güvenilir bir tasarım planı araştırmaya devam ettim."]
+      },
+      tags: ["monitoring", "overnight runs", "planning"], imageAlt: { en: "Photo from the December 2, 2026 journal entry", fi: "Valokuva 2. joulukuuta 2026 päiväkirjamerkinnästä", tr: "2 Aralık 2026 günlük kaydından fotoğraf" }
+    },
+    {
+      slug: "rest-day-and-audiobooks-after-barcelona", date: "2026-11-24", category: "Daily Life", location: "Móra d’Ebre", image: "24_marraskuu.jpg",
+      title: {
+        en: "A Rest Day and Audiobooks After Barcelona",
+        fi: "Täydellinen lepopäivä ja äänikirjoja Barcelonan jälkeen",
+        tr: "Barselona'dan Sonra Tam Bir Dinlenme Günü ve Sesli Kitaplar"
+      },
+      summary: {
+        en: "After an eventful Barcelona trip, the day was dedicated to rest, groceries and audiobooks.",
+        fi: "Elämyksellisen Barcelona-reissun ja myöhäisen paluumatkan jälkeen päivä kului rauhalliseen lepään, kauppaostoksiin ja äänikirjoihin.",
+        tr: "Yoğun Barselona gezisi ve geç dönüşün ardından gün tamamen dinlenmeye, market alışverişine ve sesli kitaplara ayrıldı."
+      },
+      paragraphs: {
+        en: ["Tuesday was a genuinely quiet day. After the fast-paced, experience-filled four-day Barcelona trip and the late journey home, both body and mind needed proper rest.", "We used the day mainly for recovery and recharging. We briefly visited the shop for groceries, while the rest of my day was spent comfortably in bed listening to audiobooks.", "It was exactly the kind of peaceful break needed before returning to the normal routine and work projects."],
+        fi: [
+          "Tiistai oli kokonaisuudessaan todella rauhallinen, eikä päivän aikana tapahtunut mitään sen ihmeellisempää. Vauhdikkaan ja elämyksentäyteisen neljän päivän Barcelona-reissun sekä myöhäisen paluumatkan jälkeen tuntui siltä, että keho ja mieli kaipasivat nyt vain kunnon lepoa.",
+          "Käytimmekin tämän päivän täysin palautumiseen ja akkujen lataamiseen. Välillä piipahdimme pikaisesti kaupassa hakemassa hieman ruokatarvikkeita jääkaappiin, mutta muuten oma päiväni kului rennosti sängyssä loikoillen ja äänikirjaa kuunnellen.",
+          "Juuri tällainen kiireetön välipäivä teki todella hyvää ennen kuin palaamme taas kunnolla arkirytmiin ja projektien pariin!"
+        ],
+        tr: ["Salı günü tamamen sakin geçti. Hızlı ve deneyim dolu dört günlük Barselona gezisinin ve geç dönüşün ardından bedenin ve zihnin gerçekten dinlenmeye ihtiyacı vardı.", "Günü tamamen toparlanmaya ve şarj olmaya ayırdık. Buzdolabına birkaç ürün almak için kısa bir market ziyaretinde bulunurken, günün geri kalanında rahatça yatakta uzanıp sesli kitap dinledim.", "Normal rutinimize ve projelerimize dönmeden önce tam da böyle sakin bir ara iyi geldi."]
+      },
+      tags: ["daily life", "rest", "audiobooks"], imageAlt: { en: "Photo from the November 24, 2026 journal entry", fi: "Valokuva 24. marraskuuta 2026 päiväkirjamerkinnästä", tr: "24 Kasım 2026 günlük kaydından fotoğraf" }
+    },
+    {
+      slug: "productive-workday-and-new-pull-request", date: "2026-11-25", category: "Internship", location: "Móra d’Ebre", image: "25_marraskuu.jpg",
+      title: {
+        en: "A Productive Workday, a New Pull Request and a Visit",
+        fi: "Tehokas työpäivä, uusi Pull Request ja vierailun odotusta",
+        tr: "Verimli Bir İş Günü, Yeni Pull Request ve Gelecek Misafir"
+      },
+      summary: {
+        en: "Project work advanced quickly, I opened a Pull Request and prepared for a local friend's evening visit.",
+        fi: "Projektin parissa edettiin tehokkaasti, uusi Pull Request lähetettiin tiimin katselmoitavaksi ja iltaa odotti vierailu.",
+        tr: "Proje verimli şekilde ilerledi, yeni bir Pull Request açıldı ve akşam yerel bir arkadaşın ziyareti için hazırlık yapıldı."
+      },
+      paragraphs: {
+        en: ["Wednesday started with a quick breakfast before sitting down to work. The clear goal was to move the project forward as much as possible during the daytime because our local friend Iqrash was coming over in the evening.", "The work went very well and efficiently. The implementation built on Pere's code base began to take shape.", "Once it reached a good stage, I committed the changes to Git and opened a new Pull Request so the team could review it before merging.", "After closing the work computer, we stopped briefly at the nearby shop for snacks and treats for Iqrash's visit. It was a productive day that ended in a relaxed evening together."],
+        fi: ["Keskiviikko lähti käyntiin nopealla aamupalalla, minkä jälkeen istahdin suoraan koneen ja töiden äärelle. Päivän selkeänä tavoitteena oli saada edistettyä projektia mahdollisimman paljon päiväsaikaan, sillä illalla meille oli tulossa kylään tuttu paikallinen kaverimme Iqrash.", "Työt sujuivat tänään todella hyvin ja tehokkaasti. Peren koodipohjan päälle rakentuva kokonaisuus alkoi löytää muotonsa.", "Kun sain muutokset hyvään vaiheeseen, puskin koodit Gitiin ja avasin uuden Pull Requestin, jotta muu tiimi pääsisi katsomaan sen läpi ennen hyväksymistä.", "Kun työkoneet oli saatu kiinni ja PR laitettu eteenpäin, kävin vielä illalla pikaisesti lähikaupassa hakemassa pientä naposteltavaa vierailua varten. Tehokas ja aikaansaava päivä vaihtui rentoon illanviettoon."],
+        tr: ["Çarşamba hızlı bir kahvaltıyla başladı; ardından hemen bilgisayarın başına geçtim. Günün hedefi proje üzerinde gün içinde mümkün olduğunca ilerlemekti çünkü akşam yerel arkadaşımız Iqrash bize geliyor.", "İşler çok verimli ilerledi. Pere'nin kod temeli üzerine kurulan çözüm şekillenmeye başladı.", "Değişiklikler yeterli olgunluğa ulaştığında Git'e gönderip takımın incelemesi için yeni bir Pull Request açtım.", "Bilgisayarı kapattıktan sonra Iqrash'ın ziyareti için küçük atıştırmalıklar almak üzere yakın markete gittik. Verimli bir günün ardından rahat bir akşam geçirdik."]
+      },
+      tags: ["work in progress", "Pull Request", "friends"], imageAlt: { en: "Photo from the November 25, 2026 journal entry", fi: "Valokuva 25. marraskuuta 2026 päiväkirjamerkinnästä", tr: "25 Kasım 2026 günlük kaydından fotoğraf" }
+    },
+    {
+      slug: "blog-reports-and-an-evening-with-guests", date: "2026-11-26", category: "Daily Life", location: "Móra d’Ebre", image: "26_marraskuu'.jpg",
+      title: {
+        en: "Blog Improvements, Reports and an Evening with Guests",
+        fi: "Blogisivun hiomista, raporttien kirjoittamista ja vieraita illalla",
+        tr: "Blog Geliştirmeleri, Raporlar ve Misafirli Akşam"
+      },
+      summary: {
+        en: "I improved the travel blog and internship reports while waiting for PR feedback, then hosted Iqrash and Darian.",
+        fi: "Paransin matkablogia ja työharjoitteluraportteja PR-palautetta odotellessa ja vietin illan Iqrashin ja Darianin kanssa.",
+        tr: "Pull Request geri bildirimini beklerken blogu ve staj raporlarını geliştirdim, akşam Iqrash ve Darian'ı ağırladım."
+      },
+      paragraphs: {
+        en: ["Thursday was quieter for coding because the previous day's Pull Request had not yet been reviewed. Rather than waiting passively, I used the extra time to improve this travel blog and update internship reports.", "It was useful to make progress on both documentation and the website while the main project waited for team feedback.", "In the evening, Iqrash returned with another friend, Darian. We spent the night talking and sharing news in a relaxed atmosphere."],
+        fi: [
+          "Torstai oli minulle varsinaisen koodauksen osalta jälleen hieman rauhallisempi, sillä eilen avamaani Pull Requestia ei ollut vielä ehditty käydä läpi. Koska en halunnut jäädä vain odottelemaan toimettomana, hyödynsin ylimääräisen ajan parantelemalla tätä omaa matkablogisivustoani sekä kirjoittamalla työharjoitteluun liittyviä raportteja ajan tasalle. On aina mukava saada sekä dokumentointia että omaa sivustoa hiottua eteenpäin silloin, kun varsinainen projekti odottaa tiimin palautetta.",
+          "Illemmalla rauhallinen työpäivä vaihtui jälleen mukavaan illanviettoon, kun edelliseltäkin päivältä tuttu kaverimme Iqrash tuli käymään luonamme – ja tällä kertaa hän toi mukanaan myös toisen kaverinsa, Darianin. Päivä päättyi rennoissa merkeissä yhdessä jutellen ja kuulumisia vaihtaen!"
+        ],
+        tr: ["Perşembe günü bir önceki gün açtığım Pull Request henüz incelenmediği için kodlama açısından biraz daha sakin geçti. Boş beklemek yerine ek zamanımı bu seyahat blogunu geliştirmek ve staj raporlarını güncel tutmak için kullandım.", "İlemdeki proje ekipten geri bildirim beklerken hem belgeler hem de web sitesi adına ilerlemek iyi oldu.", "Akşam Iqrash, arkadaş Darian ile birlikte tekrar geldi. Geceyi rahat bir ortamda sohbet ederek ve haberleşerek geçirdik."]
+      },
+      tags: ["blog", "reports", "friends"], imageAlt: { en: "Photo from the November 26, 2026 journal entry", fi: "Valokuva 26. marraskuuta 2026 päiväkirjamerkinnästä", tr: "26 Kasım 2026 günlük kaydından fotoğraf" }
+    },
+    {
+      slug: "pull-request-approved-games-and-news-from-finland", date: "2026-12-01", category: "Daily Life", location: "Móra d’Ebre", image: "1_joulukuu.jpg",
+      title: {
+        en: "Pull Request Approved, Gaming with Friends and News from Finland",
+        fi: "PR hyväksytty, pelailua kavereiden kanssa ja kuulumisia koti-Suomeen",
+        tr: "Pull Request Onaylandı, Arkadaşlarla Oyun ve Finlandiya'dan Haberler"
+      },
+      summary: {
+        en: "The fifth task Pull Request was accepted, so I took a relaxed day with friends and calls to family in Finland.",
+        fi: "Eilinen Pull Request hyväksyttiin, joten vietin ansaitun lepopäivän pelaillen kavereiden kanssa ja soitellen Suomeen.",
+        tr: "Beşinci görevin Pull Request'i kabul edildi; günü arkadaşlarla ve Finlandiya'daki aileyle görüşerek dinlenerek geçirdim."
+      },
+      paragraphs: {
+        en: ["December began with the great news that yesterday's Pull Request had been reviewed and accepted.", "After completing such a large work package, I took the day as a well-earned rest day.", "I played games with friends and called family in Finland to exchange news and catch up."]
+        ,
+        fi: [
+          "Joulukuun ensimmäinen päivä alkoi parhaalla mahdollisella tavalla: heti aamusta selvisi, että eilinen Pull Requestini oli tarkistettu ja hyväksytty mukaan projektiin! Onnistuminen toi heti kevyen ja innostuneen mielen koko päiväksi.",
+          "Koska iso työrupeama oli saatu onnistuneesti pakettiin ja uutiset olivat näin hyviä, päätin ottaa tämän päivän ansaitun palkitsevasti ja rauhassa. Vietin päivää pelaillen yhdessä kavereiden kanssa ja irrottautuen hetkeksi koodaamisesta, minkä lisäksi soittelin myös kotiväelle Suomeen ja vaihdoin rauhassa kuulumisia puolin ja toisin. Joulukuu ei olisi voinut käynnistyä mukavammalla fiiliksellä!"
+        ]
+        ,
+        tr: ["Aralık, dün açtığım Pull Request'in incelenip kabul edildiğinin öğrenilmesiyle başladı.", "Büyük bir çalışma aşaması başarıyla tamamlandığı için günü dinlenerek geçirmeye karar verdim.", "Arkadaşlarla oyun oynadım ve Finlandiya'daki ailemle görüşüp haberleştim."]
+      },
+      tags: ["Pull Request", "rest", "friends", "family"], imageAlt: { en: "Photo from the December 1, 2026 journal entry", fi: "Valokuva 1. joulukuuta 2026 päiväkirjamerkinnästä", tr: "1 Aralık 2026 günlük kaydından fotoğraf" }
+    },
+    {
+      slug: "task-five-turkish-meal-and-pull-request", date: "2026-11-30", category: "Internship", location: "Móra d’Ebre", image: "30_marraskuu.jpg",
+      title: {
+        en: "Turkish Home Cooking, Task 5 and a New Pull Request",
+        fi: "Turkkilaista kotiruokaa, #5-tehtävän toteutus ja uusi Pull Request",
+        tr: "Türk Ev Yemeği, 5. Görev ve Yeni Pull Request"
+      },
+      summary: {
+        en: "I implemented the Task 5 --include-failed option, tested it and opened a Pull Request.",
+        fi: "Nukuin Tarragonan-retken jälkeen pidempään, valmistin kikhernepataa ja toteutin sekä testasin uuden --include-failed-toiminnon ennen Pull Requestin avaamista.",
+        tr: "5. görevin --include-failed seçeneğini uyguladım, test ettim ve Pull Request açtım."
+      },
+      paragraphs: {
+        en: ["Monday began later after the Tarragona trip. I cooked Turkish chickpea stew with rice, then returned to Task 5.", "The new --include-failed option exports failed runs clearly marked while keeping normal behaviour and training data unchanged.", "Failed runs are directed to a separate target and the log records success or the error reason.", "I added unit tests, verified the changes and opened a Pull Request for team review."]
+        ,
+        fi: [
+          "Maanantaiaamu alkoi minulle hieman tavallista myöhemmin, sillä sain nukuttua kunnolla univelkoja pois eilisen pitkän Tarragonan-retken jäljiltä. Kun nousin ylös pirteänä, valmistin itselleni kunnollisen ja täyttävän turkkilaisen kotiruoan – sulu nohut yemeği -kikhernepataa riisin kera. Lämmin ja mausteinen ruoka antoi täydellisesti energiaa viikon aloitukseen.",
+          "Hyvän aterian jälkeen siirryin jatkamaan #5-tehtävän (Keep the failures) parissa eteenpäin. Pääsin toteuttamaan vientityökaluun uuden valinnaisen toiminnon (--include-failed), jonka avulla myös epäonnistuneet suoritusepisodit voidaan viedä aineistoon selkeästi merkittyinä ilman, että oletuskäyttäytyminen tai varsinainen koulutusdata muuttuu. Muutosten ansiosta epäonnistuneet suoritukset merkitään selkeästi erikseen ja ohjataan omaan kohteeseensa, jotta ne eivät koskaan sekoitu vahingossa varsinaiseen opetusdataan, ja samalla lokitiedostoon tallentuu tarkempi tieto onnistumisesta sekä mahdollisesta virhesyystä.",
+          "Kun koodimuutokset olivat valmiina, kirjoitin niille vielä yksikkötestit ja varmistin ajoilla, että kaikki toimii juuri niin kuin pitääkin. Sen jälkeen puskin muutokset Gitiin ja avasin uuden Pull Requestin tiimin katselmoitavaksi, jotta he pääsevät tarkistamaan ratkaisun ja hyväksymään sen mukaan projektiin. Työpäivän päätteeksi oli todella hyvä fiilis siitä, kuinka sujuvasti tämä osuus eteni toteutuksesta testaukseen ja katselmointiin!"
+        ]
+        ,
+        tr: ["Pazartesi Tarragona gezisinin ardından biraz geç başladı. Nohut yemeğini pilavla hazırladım ve 5. göreve döndüm.", "Yeni --include-failed seçeneği başarısız çalışmaları açıkça işaretleyerek dışa aktardı; varsayılan davranış ve eğitim verisi değişmedi.", "Başarısız çalışmalar ayrı bir hedefe yönlendirildi ve log başarıyı veya hata nedenini kaydetti.", "Birim testleri ekledim, çalışmaları doğruladım ve ekip incelemesi için Pull Request açtım."]
+      },
+      tags: ["failed episodes", "export", "Pull Request", "testing"], imageAlt: { en: "Photo from the November 30, 2026 journal entry", fi: "Valokuva 30. marraskuuta 2026 päiväkirjamerkinnästä", tr: "30 Kasım 2026 günlük kaydından fotoğraf" }
+    },
+    {
+      slug: "task-five-planning-and-tarragona-trip", date: "2026-11-29", category: "Travel", location: "Móra d’Ebre · Tarragona", image: "29_marraskuu.jpg",
+      title: {
+        en: "Task 5 Planning and a Tarragona Day Trip",
+        fi: "Uuden #5-tehtävän pariin ja päiväretki Tarragonaan paikallisten kanssa",
+        tr: "5. Görev Planlaması ve Tarragona Gezisi"
+      },
+      summary: {
+        en: "I began planning how failed episodes should move through the pipeline, then joined local friends for Tarragona.",
+        fi: "Aloitin #5-tehtävän suunnittelun ja lähdin Rasqueran paikallisten ystävien kanssa päiväretkelle Tarragonaan.",
+        tr: "Başarısız bölümlerin veri hattından nasıl aktarılması gerektiğini planladım; ardından yerel arkadaşlarla Tarragona'ya gittim."
+      },
+      paragraphs: {
+        en: ["Sunday began with the new Task 5, Keep the failures. The goal was to export failed runs while keeping normal training data unchanged.", "I quickly learned that an export flag alone was insufficient. The data had to be preserved and transferred before the failure handling pipeline.", "After work we travelled to Tarragona with local friends. They showed us historic sights and major tourist areas, making the trip both relaxing and educational."],
+        fi: [
+          "Sunnuntaiaamu käynnistyi heti sillä, että paneuduin seuraavaan projektitehtävään, #5-tehtävään (Keep the failures). Edellisen tehtävän onnistuneen maaliin saamisen jälkeen oli mielenkiintoista päästä heti kiinni uuteen kokonaisuuteen, jonka tavoitteena on mahdollistaa myös epäonnistuneiden suoritusepisodien vienti selkeästi merkittyinä ilman, että oletustoiminta tai varsinainen koulutusdata muuttuu.",
+          "Perehdyin tehtävän kuvaukseen ja taustoihin heti aamusta, ja nopeasti kävi ilmi, miten monivaiheisesta ketjusta tässä on kyse. Pelkkä vientityökalun lippu ei vielä yksin riitä, jos itse dataa ei tallenneta tai kuljeteta epäonnistuneista yrityksistä eteenpäin alkupäässä. Oli todella hyödyllistä hahmottaa heti alussa, miten eri osat – laitteiston pää, tiedonsiirto ja vientiputki – kytkeytyvät toisiinsa ja missä kohtaa ketjua tietoa tällä hetkellä jää puuttumaan. Päivä alkoi siis selkeällä suunnittelulla ja kokonaisuuden haltuunotolla ennen varsinaista toteutusta, ja uusi tekninen haaste tuntui heti sopivan kiperältä ja palkitsevalta!",
+          "Töiden jälkeen valmistauduimme tyttöjen kanssa vauhdilla lähtöön, sillä iltapäivän suunnitelmana oli lähteä tutun Rasqueran kaveriporukan kanssa retkelle Tarragonaan. Tapasimme kaverit Móra la Novan juna-asemalla. On aivan mielettömän mukavaa matkustaa paikallisten kanssa, kun he tuntevat systeemit läpikotaisin eikä itse tarvitse stressata tai arvailla mitään.",
+          "Tällä kertaa itse junamatkakin oli todella miellyttävä yllätys: kyseisessä junassa oli selkeät pysäkki- ja matkanäytöt sekä kuulutukset, joita meidän aiemmissa junissamme ei ollut lainkaan. Kun mainitsimme asiasta Rasqueran porukalle, he olivat aivan ihmeissään. Siitä me tytöt tajusimmekin, että aiempien reissujen puutteet olivat johtuneet vain omasta huonosta tuuristamme junavuorojen suhteen!",
+          "Perillä Tarragonassa paikallinen kaveriporukkamme toimi mainioina oppaina ja esitteli meille kaupungin historiallisia nähtävyyksiä sekä keskeisiä turistikohteita. Oli todella mukavaa kierrellä historiallisissa maisemissa paikallisten seurassa ja kuulla paikoista samalla. Kaiken kaikkiaan reissu oli erittäin onnistunut ja mielenkiintoinen!"
+        ],
+        tr: ["Pazar günü 5. görev olan Hataları Sakla ile başladı. Amaç, başarısız çalışmaları dışa aktarmak ve normal eğitim verisini değiştirmemekti.", "Tek bir dışa aktarma bayrağının yeterli olmadığını; başarısız veri başlangıç aşamasında saklanmalı ve aktarılmalı olduğunu gördüm.", "İşten sonra yerel arkadaşlarla Tarragona'ya gittik. Tarihi yerleri ve turistik noktaları gezerek hem keyifli hem öğretici bir gün geçirdik."]
+      },
+      tags: ["work in progress", "travel", "Tarragona", "failed episodes"], imageAlt: { en: "Photo from the November 29, 2026 journal entry", fi: "Valokuva 29. marraskuuta 2026 päiväkirjamerkinnästä", tr: "29 Kasım 2026 günlük kaydından fotoğraf" }
+    },
+    {
+      slug: "task-four-complete-critical-bug-fix-and-celebration", date: "2026-11-28", category: "Internship", location: "Móra d’Ebre", image: "28_marraskuu.jpg",
+      title: {
+        en: "The Critical Bug Hunt, Task 4 Complete and a Celebration",
+        fi: "Kriittisen bugin jäljillä, #4-tehtävä vihdoin maalissa ja juhlahetki kahvilassa",
+        tr: "Kritik Hata Avı, 4. Görev Tamamlandı ve Kutlama"
+      },
+      summary: {
+        en: "A critical data-loss bug was confirmed and fixed, and all 44 tests passed before celebrating at Free Man.",
+        fi: "Testauksessa löytyi kriittinen datan katoamisen riski, tiimi vahvisti bugin ja korjasi lähettäjän; koko testisarja läpäisi 44 testillä.",
+        tr: "Önemli bir veri kaybı hatası doğrulanıp düzeltildi ve kutlamadan önce 44 testin tamamı geçti."
+      },
+      paragraphs: {
+        en: ["Saturday began with continued testing of Task 4. We discovered that the sender could delete a saved episode on Jetson even after the receiver marked a transfer failed due to size or checksum errors.", "The team confirmed this was a real bug and rapidly fixed the sender; ffmpeg was also updated on the training server.", "I reran the complete test set on the real training machine: all 44 tests passed.", "After review and squash-merging, Task 4, Never lose data again, was complete. I celebrated with drinks at Free Man."],
+        fi: [
+          "Lauantaiaamu käynnistyi omalta osaltani hyppäämällä suoraan töiden ja testauksen ääreen jatkamaan eilistä urakkaa. Vaikka oli viikonloppu, halusin viedä #4-tehtävän kunnolla maaliin saakka – ja päivä osoittautuikin todella merkittäväksi koko projektin kannalta!",
+          "Testausta, kriittinen bugilöytö ja odotteluvaiheita",
+          "Ajaessani perusteellisia testejä järjestelmälle paljastui todella tärkeä virhe: tiedostojen lähettäjäpuoli poisti tallennetun episodin robotin laitteelta (Jetsonilta), vaikka vastaanottopää oli merkinnyt siirron epäonnistuneeksi tarkistussumma- tai kokovirheen vuoksi. Tämä oli juuri sellainen tilanne, joka olisi voinut johtaa arvokkaan datan katoamiseen oikeassa käytössä! Tiimi vahvisti löydökseni aidoksi bugiksi ja julkaisi lähettäjään nopeasti korjauksen, minkä lisäksi koulutuspalvelimelle päivitettiin uudempi videonkäsittelytyökalu (ffmpeg). Kun päivitykset olivat paikallaan, ajoin koko testisarjan läpi oikealla koulutuskoneella – ja tulos oli puhdas: 44 testiä läpi ilman yhtäkään virhettä.",
+          "Matkan varrelle mahtui myös hieman odottelua, kun tiimi teki koodikatselmointia, päivitti palvelinympäristöä ja avasi tarvittavan paikallisen verkkoyhteyden testausta varten. Lopulta katselmoija hyväksyi kaikki tekemäni muutokset yhdistettäväksi pääkoodipohjaan (squash-merge), ja yksi pieni jatkokehityskohta kirjattiin tiimin omalle seurantalistalle.",
+          "Olin aivan mielettömän iloinen ja ylpeä siitä, että sain nyt koko #4-tehtävän (Never lose data again) onnistuneesti ja perusteellisesti valmiiksi alusta loppuun! Suuren urakan ja onnistumisen kunniaksi suuntasin suoraan lempikahvilaani Free Maniin nauttimaan muutaman juoman ja juhlistamaan merkkipaalua."
+        ]
+      },
+      tags: ["bug fix", "Never lose data again", "testing", "celebration"], imageAlt: { en: "Photo from the November 28, 2026 journal entry", fi: "Valokuva 28. marraskuuta 2026 päiväkirjamerkinnästä", tr: "28 Kasım 2026 günlük kaydından fotoğraf" }
+    },
+    {
+      slug: "precise-pr-feedback-and-pipeline-finalization", date: "2026-11-27", category: "Internship", location: "Móra d’Ebre", image: "27_marraskuu.jpg",
+      title: {
+        en: "Precise PR Feedback and Data-Pipeline Finalization",
+        fi: "Tarkkaa PR-palautetta ja dataputken viimeistelyä",
+        tr: "Ayrıntılı PR Geri Bildirimi ve Veri Hattı Sonlandırma"
+      },
+      summary: {
+        en: "A detailed Pull Request review led to reporting, test-environment and safety improvements.",
+        fi: "Tarkka Pull Request -palautteet johdatti raportointi-, testaus- ja turvallisuusparannuksiin.",
+        tr: "Ayrıntılı Pull Request incelemesi raporlama, test ortamı ve güvenlik iyileştirmelerine yol açtı."
+      },
+      paragraphs: {
+        en: ["Friday began by checking GitHub and finding the Pull Request feedback. We reviewed every item carefully with Emilio before implementation.", "I improved episode status reporting and separate log handling so deleted-yet-confirmed episodes did not disappear from reports.", "I expanded episode searches across folders and subfolders, refined timestamps and incomplete-download handling, and added stuck-process detection.", "In the sandbox, simulated transfer fallbacks were replaced with real transfer operations and missing scripts now stop tests clearly.", "I also added path safety checks, dependency checks and stricter verification of errors and control episodes."]
+        ,
+        fi: [
+          "Perjantaiaamu lähti käyntiin tarkistamalla sähköposti ja GitHub heti herättyäni: oliko Pull Request vihdoin käyty läpi? Ja sieltähän se iloinen uutinen löytyi – kyllä oli, ja olin saanut tiimiltä todella tarkan ja selkeän palautteen siitä, mitä kohtia koodissa pitäisi vielä muuttaa ja tarkentaa!",
+          "Kävimme palautekohdat yhdessä läpi työnohjaajamme Emilion kanssa, jotta kaikki yksityiskohdat ja vaatimukset olivat varmasti kristallinkirkkaat, minkä jälkeen sukelsin suoraan työn pariin tekemään tarvittavia korjauksia. Päivä oli teknisesti todella antoisa, ja sain vietyä läpi useita tärkeitä parannuksia sekä datan raportointiin että testausympäristöön.",
+          "Raportoinnin tarkentaminen",
+          "• Päivitin episodien tilaseurannan lukemaan tarkempia tilatietoja ja lisäsin erillisen lokitiedoston käsittelyn, jotta lähetyksen jälkeen poistetut mutta onnistuneesti vahvistetut episodit eivät katoa loppuraportista.",
+          "• Laajensin episodihakujen kansiorakenteita niin, että raportti tunnistaa valmiit aineistot kattavammin kaikista eri kohdekansioista ja alikansioista.",
+          "• Viimeistelin aikaleimojen käsittelyn, rajasin keskeneräisten latausten seurannan oikeisiin saapuvien tiedostojen kansioihin, lisäsin jumiin jääneiden prosessien tunnistuksen sekä siistin raportin ajoparametrit ja poistin vahingossa mukaan jääneen esimerkkiraportin.",
+          "Testausympäristön (sandbox) vahvistaminen",
+          "• Korvasin testauksen simuloidut vararatkaisut aidoilla tiedonsiirto- ja vastaanottoajoilla, jotta testiketju vastaa todellista toimintaympäristöä mahdollisimman tarkasti. Samalla varmistin, että mahdollinen puuttuva skripti pysäyttää testin selkeästi virheilmoitukseen.",
+          "• Lisäsin testiskripteihin tärkeitä turva- ja esitarkistuksia muun muassa polkutarkistukset ennen tiedostojen poistoa sekä ympäristön riippuvuuksien tarkistuksen ennen ajoa ja tiukensin virhetilanteiden sekä kontrolliepisodien tarkistuksia.",
+          "Työpäivän päätteeksi oli todella palkitseva fiilis siitä, kuinka paljon selkeämmäksi, luotettavammaksi ja valmiimmaksi kokonaisuus muuttui katselmointipalautteen pohjalta!"
+        ]
+      },
+      tags: ["Pull Request", "data pipeline", "sandbox", "review"], imageAlt: { en: "Photo from the November 27, 2026 journal entry", fi: "Valokuva 27. marraskuuta 2026 päiväkirjamerkinnästä", tr: "27 Kasım 2026 günlük kaydından fotoğraf" }
+    },
+    {
+      slug: "rasquera-history-catalan-culture-and-local-friends", date: "2026-11-15", category: "Travel", location: "Rasquera", image: "15_marraskuu.jpg",
       title: { en: "A Trip to Rasquera, Local Treats and Conversations About Catalonia", fi: "Retki Rasqueraan, paikallisia herkkuja ja syvällisiä keskusteluja Kataloniasta", tr: "Rasquera Gezisi, Yerel Lezzetler ve Katalonya Üzerine Sohbetler" },
       summary: {
         en: "Eloi and his friends showed us around Rasquera, shared local pastries and spoke openly about Catalan history, culture and identity.",
@@ -312,10 +618,10 @@ window.JOURNEY_CONTENT = {
           "Móra d’Ebre'ye dönüş yolculuğumuz çok sakindi. Hava çoktan kararmıştı; ben müzik dinlerken pencereden akıp giden akşam manzaralarını izledim."
         ]
       },
-      tags: ["travel", "culture", "experiences"], imageAlt: { en: "Illustrated placeholder for a visit to Rasquera and conversations about Catalonia", fi: "Kuvituksellinen paikkamerkki Rasqueran-vierailusta ja Kataloniaa koskevista keskusteluista", tr: "Rasquera ziyareti ve Katalonya üzerine sohbetler için temsili çizim" }
+      tags: ["travel", "culture", "experiences"], imageAlt: { en: "Photo from the November 15, 2026 journal entry", fi: "Valokuva 15. marraskuuta 2026 päiväkirjamerkinnästä", tr: "15 Kasım 2026 günlük kaydından fotoğraf" }
     },
     {
-      slug: "storm-guests-and-tortilla-kitchen-mishaps", date: "2026-11-14", category: "Experiences", location: "Móra d’Ebre",
+      slug: "storm-guests-and-tortilla-kitchen-mishaps", date: "2026-11-14", category: "Experiences", location: "Móra d’Ebre", image: "14_marraskuu.jpg",
       title: { en: "A Thunderstorm, Guests and a Few Kitchen Mishaps", fi: "Ukkosta, vieraita ja hieman kommelluksia keittiössä", tr: "Fırtına, Misafirler ve Mutfakta Ufak Aksilikler" },
       summary: {
         en: "We prepared for Pol and his brother's visit and tortilla de patatas, but missing kitchen tools made the cooking a little chaotic—and very funny.",
@@ -339,10 +645,10 @@ window.JOURNEY_CONTENT = {
           "Yemek hazırlığı oldukça sıra dışı ve akılda kalıcı bir deneyime dönüştü; çünkü evimizde geleneksel İspanyol omletini hazırlamak ve çevirmek için gereken tüm mutfak gereçleri ve tabaklar yoktu. Eksik malzemeler yüzünden sonuç pek başarılı olmadı, ama durumu eğlenceyle karşıladık. Birlikte yemek yapmak ve aksiliklere gülmek yine de akşamı çok keyifli hale getirdi! Misafirler gittikten sonra dinlendik ve pazar gününe hazırlanmaya başladık."
         ]
       },
-      tags: ["daily life", "cooking", "experiences"], imageAlt: { en: "Illustrated placeholder for a stormy day, guests and a tortilla de patatas cooking mishap", fi: "Kuvituksellinen paikkamerkki ukkosesta, vieraista ja tortilla de patatasin kokkailukommelluksista", tr: "Fırtınalı bir gün, misafirler ve tortilla de patatas hazırlığındaki aksilikler için temsili çizim" }
+      tags: ["daily life", "cooking", "experiences"], imageAlt: { en: "Photo from the November 14, 2026 journal entry", fi: "Valokuva 14. marraskuuta 2026 päiväkirjamerkinnästä", tr: "14 Kasım 2026 günlük kaydından fotoğraf" }
     },
     {
-      slug: "getting-ready-for-guests-and-following-up-on-review", date: "2026-11-13", category: "Internship", location: "Móra d’Ebre",
+      slug: "getting-ready-for-guests-and-following-up-on-review", date: "2026-11-13", category: "Internship", location: "Móra d’Ebre", image: "13_marraskuu.jpg",
       title: { en: "Getting the Apartment Ready and Following Up on a Review", fi: "Kodin valmistelua vieraille ja työnohjaajan hoputtamista", tr: "Evi Misafirlere Hazırlamak ve Danışmandan Geri Bildirim İstemek" },
       summary: {
         en: "We prepared the apartment for Pol and his brother's visit. I also followed up with Emilio because my pull request was still waiting for review.",
@@ -363,10 +669,10 @@ window.JOURNEY_CONTENT = {
           "Daha önce açtığım pull request hâlâ incelenmediği için iş açısından günüm biraz daha sakindi. Sonunda danışmanımız Emilio'ya ulaşıp durumu sordum. Projede adım adım ilerlemem gerekiyor; önceki aşama incelenip onaylanmadıkça bir sonraki aşamaya geçemiyorum. Mesajı gönderdikten sonra hafta sonuna geçip ertesi günkü yemek hazırlığını beklemek iyi geldi!"
         ]
       },
-      tags: ["internship", "programming", "daily life"], imageAlt: { en: "Illustrated placeholder for preparing the apartment for guests and waiting for a project review", fi: "Kuvituksellinen paikkamerkki asunnon valmistelusta vieraille ja projektin tarkistuksen odottelusta", tr: "Evi misafirlere hazırlamak ve proje incelemesini beklemek için temsili çizim" }
+      tags: ["internship", "programming", "daily life"], imageAlt: { en: "Photo from the November 13, 2026 journal entry", fi: "Valokuva 13. marraskuuta 2026 päiväkirjamerkinnästä", tr: "13 Kasım 2026 günlük kaydından fotoğraf" }
     },
     {
-      slug: "morning-pizzas-and-polishing-the-travel-journal", date: "2026-11-12", category: "Daily Life", location: "Móra d’Ebre",
+      slug: "morning-pizzas-and-polishing-the-travel-journal", date: "2026-11-12", category: "Daily Life", location: "Móra d’Ebre", image: "12_marraskuu.jpg",
       title: { en: "Morning Pizzas, Website Improvements and a New Series", fi: "Aamupitsat, nettisivun hiomista ja uuden sarjan aloitusta", tr: "Sabah Pizzaları, Web Sitesini Geliştirme ve Yeni Bir Dizi" },
       summary: {
         en: "Noora and I picked up pizzas for breakfast. While waiting for feedback on my pull request, I worked on the travel journal website and helped the others.",
@@ -390,10 +696,10 @@ window.JOURNEY_CONTENT = {
           "İşleri bir kenara bıraktıktan sonra günün geri kalanı rahat geçti. Bir süre oyun oynadım ve yeni bir diziye başladım."
         ]
       },
-      tags: ["daily life", "programming", "food"], imageAlt: { en: "Illustrated placeholder for breakfast pizzas and work on a travel journal website", fi: "Kuvituksellinen paikkamerkki aamupitsoista ja matkapäiväkirjan nettisivun kehittämisestä", tr: "Kahvaltı pizzaları ve seyahat günlüğü web sitesi çalışması için temsili çizim" }
+      tags: ["daily life", "programming", "food"], imageAlt: { en: "Photo from the November 12, 2026 journal entry", fi: "Valokuva 12. marraskuuta 2026 päiväkirjamerkinnästä", tr: "12 Kasım 2026 günlük kaydından fotoğraf" }
     },
     {
-      slug: "data-pipeline-pr-and-plans-for-rasquera", date: "2026-11-11", category: "Internship", location: "Móra d’Ebre",
+      slug: "data-pipeline-pr-and-plans-for-rasquera", date: "2026-11-11", category: "Internship", location: "Móra d’Ebre", image: "11_marraskuuta.jpg",
       title: { en: "Finishing the Work, Opening a Pull Request and Planning Rasquera", fi: "Viimeistelyä, Pull Request ja suunnitelmia Rasqueraan", tr: "İşi Tamamlama, Pull Request Açma ve Rasquera Planları" },
       summary: {
         en: "I brought the data-pipeline reliability task to its final stage and opened a pull request for Emilio to review. We also started planning a visit to Eloi's hometown, Rasquera.",
@@ -417,10 +723,10 @@ window.JOURNEY_CONTENT = {
           "İş gününün ardından akşamı tamamen kendimize ayırdık ve kız kıza rahat bir akşam geçirdik. Kod satırları ve inceleme bekleyişinden sonra zihnimizi boşaltmak için tam da gereken şeydi."
         ]
       },
-      tags: ["internship", "programming", "travel"], imageAlt: { en: "Illustrated placeholder for completing a data-pipeline task and planning a visit to Rasquera", fi: "Kuvituksellinen paikkamerkki dataputkitehtävän viimeistelystä ja Rasqueran-vierailun suunnittelusta", tr: "Veri hattı görevini tamamlama ve Rasquera ziyareti planlama için temsili çizim" }
+      tags: ["internship", "programming", "travel"], imageAlt: { en: "Photo from the November 11, 2026 journal entry", fi: "Valokuva 11. marraskuuta 2026 päiväkirjamerkinnästä", tr: "11 Kasım 2026 günlük kaydından fotoğraf" }
     },
     {
-      slug: "cafe-mercadona-and-data-pipeline-work", date: "2026-11-10", category: "Daily Life", location: "Móra d’Ebre",
+      slug: "cafe-mercadona-and-data-pipeline-work", date: "2026-11-10", category: "Daily Life", location: "Móra d’Ebre", image: "10_marraskuu.jpg",
       title: { en: "A Morning Café, Our First Visit to Mercadona and Data-Pipeline Work", fi: "Aamukahvila, ensivisiitti Mercadonaan ja dataputken hiomista", tr: "Sabah Kafesi, Mercadona'ya İlk Ziyaret ve Veri Hattı Çalışması" },
       summary: {
         en: "We left home during the weekly cleaning, enjoyed coffee and hot chocolate at Free Man, and visited Móra d’Ebre's Mercadona for the first time.",
@@ -447,10 +753,10 @@ window.JOURNEY_CONTENT = {
           "Akşamın ilerleyen saatlerinde arkadaşlarımla biraz oyun oynadım. Kodlamaya güzel bir mola oldu ve turun ardından günü sakin bir şekilde bitirmek kolaylaştı."
         ]
       },
-      tags: ["daily life", "programming", "food"], imageAlt: { en: "Illustrated placeholder for a café visit, grocery shopping and data-pipeline work", fi: "Kuvituksellinen paikkamerkki kahvilakäynnistä, ruokaostoksista ja dataputken parissa työskentelystä", tr: "Kafe ziyareti, market alışverişi ve veri hattı çalışması için temsili çizim" }
+      tags: ["daily life", "programming", "food"], imageAlt: { en: "Photo from the November 10, 2026 journal entry", fi: "Valokuva 10. marraskuuta 2026 päiväkirjamerkinnästä", tr: "10 Kasım 2026 günlük kaydından fotoğraf" }
     },
     {
-      slug: "data-reliability-testing-dinner-and-barcelona-plans", date: "2026-11-09", category: "Internship", location: "Móra d’Ebre",
+      slug: "data-reliability-testing-dinner-and-barcelona-plans", date: "2026-11-09", category: "Internship", location: "Móra d’Ebre", image: "9_marraskuuta.jpg",
       title: { en: "Data-Reliability Testing, Dinner Plans and Barcelona Sightseeing", fi: "Datan varmistamista, illallisen hakua ja Barcelonan nähtävyyksien suunnittelua", tr: "Veri Güvenilirliği Testleri, Akşam Yemeği ve Barselona Gezisi Planları" },
       summary: {
         en: "I began the data-pipeline reliability task (#4), testing how it handles full disks and interrupted connections. In the evening, we picked up dinner and planned our Barcelona sightseeing.",
@@ -477,7 +783,7 @@ window.JOURNEY_CONTENT = {
           "Akşam yemeğimizi yedikten sonra sonraki adımları konuşmak için danışmanımız Emilio'yla bir toplantı ayarlayıp takvime ekledik. Uyumadan önce kızlarla seyahat planlarına geri döndük ve yakında yapacağımız Barselona gezisinde mutlaka görmek istediğimiz yeni yerleri ve ilgi çekici noktaları araştırdık."
         ]
       },
-      tags: ["internship", "programming", "daily life", "travel"], imageAlt: { en: "Illustrated placeholder for data-pipeline reliability testing and Barcelona trip planning", fi: "Kuvituksellinen paikkamerkki dataputken luotettavuuden testaamisesta ja Barcelonan-matkan suunnittelusta", tr: "Veri hattı güvenilirliği testleri ve Barselona gezisi planlaması için temsili çizim" }
+      tags: ["internship", "programming", "daily life", "travel"], imageAlt: { en: "Photo from the November 9, 2026 journal entry", fi: "Valokuva 9. marraskuuta 2026 päiväkirjamerkinnästä", tr: "9 Kasım 2026 günlük kaydından fotoğraf" }
     },
     {
       slug: "breakthrough-successful-model-training-and-barcelona-bookings", date: "2026-11-08", category: "Internship", location: "Móra d’Ebre", image: "8_marras.jpg",
@@ -548,7 +854,7 @@ window.JOURNEY_CONTENT = {
       imageAlt: { en: "Illustrated placeholder for SSH troubleshooting and Barcelona trip planning", fi: "Kuvituksellinen paikkamerkki SSH-yhteyden selvittelystä ja Barcelonan-matkan suunnittelusta", tr: "SSH sorunlarını giderme ve Barselona gezisi planlaması için temsili çizim" }
     },
     {
-      slug: "my-turn-at-robot-training-and-a-slow-run", date: "2026-11-06", category: "Internship", location: "Móra d’Ebre", image: "5_marras.jpg",
+      slug: "my-turn-at-robot-training-and-a-slow-run", date: "2026-11-06", category: "Internship", location: "Móra d’Ebre", image: "6_marras.jpg",
       title: { en: "My Turn at Robot Training and a Slow Start", fi: "Omaa vuoroa robottikoulutuksen parissa ja vähän haasteitakin", tr: "Robot eğitimi sırası bende ve bazı zorluklar" },
       summary: {
         en: "I took over the simulation task after Emilia ran into project issues, but confusion about the steps left the training unexpectedly slow. After asking Emilio for advice, I decided to try again with a fresh mind the next day.",
@@ -573,10 +879,10 @@ window.JOURNEY_CONTENT = {
         ]
       },
       tags: ["internship", "robotics", "learning"],
-      imageAlt: { en: "Illustrated placeholder for troubleshooting a robot simulation training run", fi: "Kuvituksellinen paikkamerkki robottisimulaation koulutusajon ongelmanratkaisusta", tr: "Robot simülasyonu eğitimindeki sorunları gidermek için temsili çizim" }
+      imageAlt: { en: "Photo from the November 6, 2026 journal entry", fi: "Valokuva 6. marraskuuta 2026 päiväkirjamerkinnästä", tr: "6 Kasım 2026 günlük kaydından fotoğraf" }
     },
     {
-      slug: "simulation-training-and-barcelona-trip-planning", date: "2026-11-05", category: "Internship", location: "Móra d’Ebre", image: "6_marras.jpg",
+      slug: "simulation-training-and-barcelona-trip-planning", date: "2026-11-05", category: "Internship", location: "Móra d’Ebre", image: "5_marras.jpg",
       title: { en: "Simulation Training and Planning a Trip to Barcelona", fi: "Simulaatiokoulutusta ja Barcelonan-matkan suunnittelua", tr: "Simülasyon eğitimi ve Barselona gezisi planları" },
       summary: {
         en: "While Emilia worked on the simulation training and Noora monitored the GPU, we planned a four-day work trip to Barcelona. I spent the rest of the day relaxing and reading while waiting for my turn.",
@@ -601,7 +907,7 @@ window.JOURNEY_CONTENT = {
         ]
       },
       tags: ["internship", "robotics", "travel", "daily life"],
-      imageAlt: { en: "Illustrated placeholder for simulation training and planning a trip to Barcelona", fi: "Kuvituksellinen paikkamerkki simulaatiokoulutuksesta ja Barcelonan-matkan suunnittelusta", tr: "Simülasyon eğitimi ve Barselona gezisi planlaması için temsili çizim" }
+      imageAlt: { en: "Photo from the November 5, 2026 journal entry", fi: "Valokuva 5. marraskuuta 2026 päiväkirjamerkinnästä", tr: "5 Kasım 2026 günlük kaydından fotoğraf" }
     },
     {
       slug: "project-work-and-an-evening-walk", date: "2026-11-04", category: "Internship", location: "Móra d’Ebre", image: "4_marras.jpg",
