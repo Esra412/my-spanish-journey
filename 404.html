@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My Spanish Journey</title>
+  </head>
+  <body>
+    <script>
+      const base = "/my-spanish-journey";
+      const path = window.location.pathname.startsWith(base)
+        ? window.location.pathname.slice(base.length).replace(/^\/+|\/+$/g, "")
+        : "";
+      const query = path ? `?route=${encodeURIComponent(path)}` : "";
+      window.location.replace(`${base}/index.html${query}`);
+    </script>
+  </body>
+</html>
