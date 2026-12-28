@@ -18,7 +18,7 @@
   <body>
     <a class="skip-link" href="#main" data-i18n="skipLink">Skip to content</a>
     <header class="site-header">
-      <a class="wordmark" href="#/" aria-label="My Spanish Journey home">
+      <a class="wordmark" href="./" data-home aria-label="My Spanish Journey home">
         <span class="wordmark-mark" aria-hidden="true">MSJ</span>
         <span>My Spanish Journey</span>
       </a>
@@ -38,22 +38,13 @@
       </nav>
     </header>
     <main id="main" tabindex="-1">
-      <div id="app" aria-live="polite"></div>
+      <div id="app"></div>
     </main>
     <footer class="site-footer">
-      <a class="wordmark footer-wordmark" href="#/">My Spanish Journey</a>
+      <a class="wordmark footer-wordmark" href="./" data-home>My Spanish Journey</a>
       <p data-i18n="footerNote">A personal journal of learning, work and life in Spain.</p>
-      <a class="back-to-top" href="#/" data-i18n="backToTop">Back to the beginning ↑</a>
+      <a class="back-to-top" href="./" data-home data-i18n="backToTop">Back to the beginning ↑</a>
     </footer>
-    <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Photo viewer">
-      <button class="lightbox-close" type="button" aria-label="Close photo viewer" data-i18n-aria="close">×</button>
-      <button class="lightbox-prev" type="button" aria-label="Previous photo" data-i18n-aria="previous">←</button>
-      <figure>
-        <img src="" alt="">
-        <figcaption></figcaption>
-      </figure>
-      <button class="lightbox-next" type="button" aria-label="Next photo" data-i18n-aria="next">→</button>
-    </div>
     <script src="translations.js"></script>
     <script src="content.js"></script>
     <script src="app.js"></script>

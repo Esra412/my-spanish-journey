@@ -8,29 +8,63 @@
   const nav = document.querySelector("#nav-links");
   const navPanel = document.querySelector("#primary-nav");
   const menuToggle = document.querySelector(".menu-toggle");
-  const lightbox = document.querySelector("#lightbox");
-  const lightboxImage = lightbox.querySelector("img");
-  const lightboxCaption = lightbox.querySelector("figcaption");
   let language = getSavedLanguage();
-  let activePhotos = [];
-  let activePhotoIndex = 0;
-  let previousFocus = null;
   let revealObserver;
 
+  const projectBase = window.location.hostname.endsWith("github.io")
+    ? "/my-spanish-journey"
+    : "";
+  const isLocalFile = window.location.protocol === "file:";
+  const localIndexPath = isLocalFile
+    ? window.location.pathname.slice(0, window.location.pathname.lastIndexOf("/") + 1) + "index.html"
+    : "";
+  const localDirectoryPath = isLocalFile
+    ? localIndexPath.slice(0, localIndexPath.lastIndexOf("/") + 1)
+    : "";
+
+  // Täytä omat tietosi. Tyhjää linkkiä ei näytetä.
+  const contactInfo = { email: "", github: "", linkedin: "" };
+  const hasContact = Object.values(contactInfo).some(Boolean);
+
+  // Kuvapolut toimivat myös artikkelien osoitteissa (/journal/...).
+  function assetHref(file) {
+    return isLocalFile ? `./${file}` : `${projectBase}/${file}`;
+  }
+
+  function routeHref(route) {
+    if (isLocalFile) {
+      return `./index.html${route === "home" ? "" : `?route=${encodeURIComponent(route)}`}`;
+    }
+    return `${projectBase}/${route === "home" ? "" : route}`;
+  }
+
+  function navigateRoute(route) {
+    const href = routeHref(route);
+    if (isLocalFile) {
+      window.location.href = href;
+      return;
+    }
+    if (window.location.pathname + window.location.search !== href) {
+      window.history.pushState({}, "", href);
+    }
+    render();
+    window.scrollTo({ top: 0, behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+  }
+
   const navigation = [
-    ["navHome", "#/"],
-    ["navAbout", "#/about"],
-    ["navInternship", "#/internship"],
-    ["navJournal", "#/journal"],
-    ["navSpain", "#/spain"],
-    ["navGallery", "#/gallery"],
-    ["navLearning", "#/learning"],
-    ["navContact", "#/contact"]
+    ["navHome", "home"],
+    ["navAbout", "about"],
+    ["navInternship", "internship"],
+    ["navJournal", "journal"],
+    ["navLearning", "learning"],
+    ["navContact", "contact"]
   ];
+
+  if (!hasContact) navigation.pop();
 
   const pageTitleKeys = {
     home: "heroTitle", about: "aboutTitle", internship: "internshipTitle",
-    journal: "journalTitle", spain: "spainTitle", gallery: "galleryTitle",
+    journal: "journalTitle",
     learning: "learnedTitle", contact: "contactTitle"
   };
 
@@ -72,7 +106,25 @@
   }
 
   function currentRoute() {
-    const route = window.location.hash.replace(/^#\/?/, "").split("?")[0];
+    const fallbackRoute = new URLSearchParams(window.location.search).get("route");
+    let route = fallbackRoute || "";
+
+    if (!route) {
+      if (isLocalFile && window.location.pathname === localIndexPath) {
+        route = "";
+      } else {
+        const basePrefix = projectBase ? `${projectBase}/` : "/";
+        route = window.location.pathname.startsWith(basePrefix)
+          ? window.location.pathname.slice(basePrefix.length)
+          : window.location.pathname.replace(/^\/+/, "");
+        route = route.replace(/^index\.html\/?/, "").replace(/\/+$/, "");
+      }
+    }
+
+    if (!route) {
+      const hash = window.location.hash;
+      if (hash.startsWith("#/")) route = hash.slice(2).split("?")[0];
+    }
     return route || "home";
   }
 
@@ -84,15 +136,16 @@
     document.querySelectorAll("[data-i18n-aria]").forEach((element) => {
       element.setAttribute("aria-label", t(element.dataset.i18nAria));
     });
-    lightbox.setAttribute("aria-label", t("galleryTitle"));
+    document.querySelectorAll("[data-home]").forEach((element) => {
+      element.setAttribute("href", routeHref("home"));
+    });
     languageSelect.value = language;
   }
 
   function renderNavigation(route) {
-    nav.innerHTML = navigation.map(([key, href]) => {
-      const target = href === "#/" ? "home" : href.slice(2);
+    nav.innerHTML = navigation.map(([key, target]) => {
       const active = route === target || (route.startsWith("journal/") && target === "journal");
-      return `<a href="${href}"${active ? ' aria-current="page"' : ""}>${escapeHTML(t(key))}</a>`;
+      return `<a href="${escapeHTML(routeHref(target))}"${active ? ' aria-current="page"' : ""}>${escapeHTML(t(key))}</a>`;
     }).join("");
   }
 
@@ -103,18 +156,17 @@
   function postCard(post, compact = false) {
     const title = translated(post.title);
     const summary = translated(post.summary);
-    const imageSrc = post.image || "photo-placeholder.svg";
+    const imageSrc = assetHref(post.image || "photo-placeholder.svg");
     return `<article class="${compact ? "feature-card" : "journal-card"} reveal">
-      <a class="image-frame" href="#/journal/${encodeURIComponent(post.slug)}" tabindex="-1" aria-hidden="true">
+      <a class="image-frame" href="${escapeHTML(routeHref(`journal/${encodeURIComponent(post.slug)}`))}" tabindex="-1" aria-hidden="true">
         <img src="${escapeHTML(imageSrc)}" alt="" loading="lazy">
       </a>
       <div>
         <span class="tag">${escapeHTML(categoryName(post.category))}</span>
-        ${post.isExample ? `<span class="sample-note">${escapeHTML(t("sampleEntry"))}</span>` : ""}
-        <h2><a href="#/journal/${encodeURIComponent(post.slug)}">${escapeHTML(title)}</a></h2>
+        <h2><a href="${escapeHTML(routeHref(`journal/${encodeURIComponent(post.slug)}`))}">${escapeHTML(title)}</a></h2>
         <time datetime="${escapeHTML(post.date)}">${escapeHTML(formatDate(post.date))}</time>
         <p>${escapeHTML(summary)}</p>
-        <a class="text-link" href="#/journal/${encodeURIComponent(post.slug)}">${escapeHTML(t("readEntry"))} →</a>
+        <a class="text-link" href="${escapeHTML(routeHref(`journal/${encodeURIComponent(post.slug)}`))}">${escapeHTML(t("readEntry"))} →</a>
       </div>
     </article>`;
   }
@@ -129,12 +181,12 @@
         </div>
         <div class="hero-aside">
           <p>${escapeHTML(t("heroIntro"))}</p>
-          <a class="button-link" href="#/journal">${escapeHTML(t("exploreJournal"))} <span aria-hidden="true">↗</span></a>
+          <a class="button-link" href="${escapeHTML(routeHref("journal"))}">${escapeHTML(t("exploreJournal"))} <span aria-hidden="true">↗</span></a>
           <span class="location">${escapeHTML(t("locationSpain"))}</span>
         </div>
       </div>
       <figure class="hero-image">
-        <img src="paa_kuva.jpeg" alt="${escapeHTML(t("heroImageAlt"))}" fetchpriority="high">
+        <img src="${escapeHTML(assetHref("paa_kuva.jpeg"))}" alt="${escapeHTML(t("heroImageAlt"))}" fetchpriority="high">
       </figure>
       <div class="intro-band reveal">
         <div><p class="eyebrow">${escapeHTML(t("openingEyebrow"))}</p><h2>${escapeHTML(t("openingTitle"))}</h2></div>
@@ -143,7 +195,7 @@
       <section class="section">
         <div class="section-heading">
           <div><p class="eyebrow">${escapeHTML(t("featuredEyebrow"))}</p><h2>${escapeHTML(t("featuredTitle"))}</h2></div>
-          <a class="text-link" href="#/journal">${escapeHTML(t("viewAll"))}</a>
+          <a class="text-link" href="${escapeHTML(routeHref("journal"))}">${escapeHTML(t("viewAll"))}</a>
         </div>
         <div class="feature-grid">${featured.map((post) => postCard(post, true)).join("")}</div>
       </section>
@@ -156,10 +208,9 @@
           </article>`).join("")}
         </div>
       </section>
-      <section class="section split-story">
-        <div class="image-frame"><img src="photo-placeholder.svg" alt="${escapeHTML(t("placeholderPhoto"))}" loading="lazy"></div>
+      <section class="section story">
         <div><p class="eyebrow">${escapeHTML(t("storyEyebrow"))}</p><h2>${escapeHTML(t("storyTitle"))}</h2>
-          <p>${escapeHTML(t("storyText"))}</p><a class="text-link" href="#/spain">${escapeHTML(t("discoverSpain"))} →</a>
+            <p>${escapeHTML(t("storyText"))}</p>
         </div>
       </section>
     </section>`;
@@ -226,43 +277,21 @@
     const minutes = Math.max(1, Math.ceil(wordCount / 220));
     const previous = posts[index - 1];
     const next = posts[index + 1];
-    const imageSrc = post.image || "photo-placeholder.svg";
+    const imageSrc = assetHref(post.image || "photo-placeholder.svg");
     return `<article class="page article">
-      <a class="article-back" href="#/journal">${escapeHTML(t("backToJournal"))}</a>
-      <p class="eyebrow">${escapeHTML(categoryName(post.category))}${post.isExample ? ` · ${escapeHTML(t("sampleEntry"))}` : ""}</p>
+      <a class="article-back" href="${escapeHTML(routeHref("journal"))}">${escapeHTML(t("backToJournal"))}</a>
+      <p class="eyebrow">${escapeHTML(categoryName(post.category))}</p>
       <h1>${escapeHTML(title)}</h1>
       <div class="article-meta"><time datetime="${escapeHTML(post.date)}">${escapeHTML(formatDate(post.date))}</time> · ${escapeHTML(t("readingMinutes", { count: minutes }))}</div>
       <figure class="article-cover"><img src="${escapeHTML(imageSrc)}" alt="${escapeHTML(translated(post.imageAlt))}"></figure>
-      <div class="article-copy">${paragraphs.map((paragraph) => `<p>${escapeHTML(paragraph)}</p>`).join("")}</div>
+      <div class="article-copy">${paragraphs.map((paragraph) => paragraph.startsWith("## ")
+        ? `<h2>${escapeHTML(paragraph.slice(3))}</h2>`
+        : `<p>${escapeHTML(paragraph)}</p>`).join("")}</div>
       <nav class="article-pager" aria-label="${escapeHTML(t("articleNavigation"))}">
-        ${previous ? `<a href="#/journal/${encodeURIComponent(previous.slug)}"><span class="tag">← ${escapeHTML(t("previous"))}</span><br>${escapeHTML(translated(previous.title))}</a>` : "<span></span>"}
-        ${next ? `<a href="#/journal/${encodeURIComponent(next.slug)}" style="text-align:right"><span class="tag">${escapeHTML(t("next"))} →</span><br>${escapeHTML(translated(next.title))}</a>` : ""}
+        ${previous ? `<a href="${escapeHTML(routeHref(`journal/${encodeURIComponent(previous.slug)}`))}"><span class="tag">← ${escapeHTML(t("previous"))}</span><br>${escapeHTML(translated(previous.title))}</a>` : "<span></span>"}
+        ${next ? `<a href="${escapeHTML(routeHref(`journal/${encodeURIComponent(next.slug)}`))}" style="text-align:right"><span class="tag">${escapeHTML(t("next"))} →</span><br>${escapeHTML(translated(next.title))}</a>` : ""}
       </nav>
     </article>`;
-  }
-
-  function renderSpain() {
-    return `<section class="page">
-      ${pageIntro("spainEyebrow", "spainTitle", "spainLead")}
-      <div class="travel-list">
-        ${[1, 2].map((number) => `<article class="travel-entry reveal"><p class="eyebrow">0${number}</p>
-          <h2>${escapeHTML(t(`travelPlace${number === 1 ? "One" : "Two"}`))}</h2>
-          <p>${escapeHTML(t(`travelPlace${number === 1 ? "One" : "Two"}Text`))}</p>
-        </article>`).join("")}
-      </div>
-    </section>`;
-  }
-
-  function renderGallery() {
-    return `<section class="page page-wide">
-      ${pageIntro("galleryEyebrow", "galleryTitle", "galleryLead")}
-      <div class="photo-grid">
-        ${content.gallery.map((photo, index) => `<button class="photo-item reveal" type="button" data-photo-index="${index}" aria-label="${escapeHTML(translated(photo.caption))}">
-          <img src="${escapeHTML(photo.image)}" alt="${escapeHTML(translated(photo.alt))}" loading="lazy">
-          <span class="gallery-caption">${escapeHTML(translated(photo.caption))}</span>
-        </button>`).join("")}
-      </div>
-    </section>`;
   }
 
   function renderLearning() {
@@ -282,19 +311,22 @@
   }
 
   function renderContact() {
+    const links = [
+      ["emailLabel", contactInfo.email && `mailto:${contactInfo.email}`],
+      ["githubLabel", contactInfo.github],
+      ["linkedinLabel", contactInfo.linkedin]
+    ].filter(([, href]) => href);
     return `<section class="page">
       ${pageIntro("contactEyebrow", "contactTitle", "contactLead")}
       <div class="contact-links">
-        <a href="mailto:your.email@example.com">${escapeHTML(t("emailLabel"))} ↗</a>
-        <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer">${escapeHTML(t("githubLabel"))} ↗</a>
-        <a href="https://www.linkedin.com/in/your-profile" target="_blank" rel="noopener noreferrer">${escapeHTML(t("linkedinLabel"))} ↗</a>
+        ${links.map(([label, href]) => `<a href="${escapeHTML(href)}" target="_blank" rel="noopener noreferrer">${escapeHTML(t(label))} ↗</a>`).join("")}
       </div>
     </section>`;
   }
 
   function renderNotFound() {
     return `<section class="page not-found"><p class="eyebrow">404</p><h1>${escapeHTML(t("notFoundTitle"))}</h1>
-      <p class="lead">${escapeHTML(t("notFoundText"))}</p><a class="text-link" href="#/">${escapeHTML(t("goHome"))} →</a>
+      <p class="lead">${escapeHTML(t("notFoundText"))}</p><a class="text-link" href="${escapeHTML(routeHref("home"))}">${escapeHTML(t("goHome"))} →</a>
     </section>`;
   }
 
@@ -346,6 +378,7 @@
     renderNavigation(route);
     closeMenu();
     let markup;
+    let article = null;
     if (route === "home") markup = renderHome();
     else if (route === "about") markup = renderAbout();
     else if (route === "internship") markup = renderInternship();
@@ -357,53 +390,18 @@
       } catch (error) {
         slug = "";
       }
+      article = content.posts.find((post) => post.slug === slug);
       markup = renderArticle(slug) || renderNotFound();
-    } else if (route === "spain") markup = renderSpain();
-    else if (route === "gallery") markup = renderGallery();
+    }
     else if (route === "learning") markup = renderLearning();
-    else if (route === "contact") markup = renderContact();
+    else if (route === "contact" && hasContact) markup = renderContact();
     else markup = renderNotFound();
     app.innerHTML = markup;
     if (route === "journal") updateJournalResults();
     observeReveals();
-    if (route === "gallery") activePhotos = content.gallery;
-    const article = route.startsWith("journal/")
-      ? sortedPosts().find((post) => post.slug === route.slice("journal/".length))
-      : null;
     const title = article ? translated(article.title) : t(pageTitleKeys[route] || "notFoundTitle");
     document.title = `${title} — My Spanish Journey`;
     document.querySelector('meta[name="description"]').content = t("heroIntro");
-  }
-
-  function openPhoto(index, trigger) {
-    activePhotos = content.gallery;
-    activePhotoIndex = index;
-    previousFocus = trigger;
-    showPhoto();
-    lightbox.hidden = false;
-    document.body.classList.add("locked");
-    lightbox.querySelector(".lightbox-close").focus();
-  }
-
-  function showPhoto() {
-    const photo = activePhotos[activePhotoIndex];
-    if (!photo) return;
-    lightboxImage.src = photo.image;
-    lightboxImage.alt = translated(photo.alt);
-    lightboxCaption.textContent = translated(photo.caption);
-    lightbox.querySelector(".lightbox-prev").setAttribute("aria-label", t("previousPhoto"));
-    lightbox.querySelector(".lightbox-next").setAttribute("aria-label", t("nextPhoto"));
-  }
-
-  function closeLightbox() {
-    lightbox.hidden = true;
-    document.body.classList.remove("locked");
-    if (previousFocus && document.contains(previousFocus)) previousFocus.focus();
-  }
-
-  function changePhoto(step) {
-    activePhotoIndex = (activePhotoIndex + step + activePhotos.length) % activePhotos.length;
-    showPhoto();
   }
 
   languageSelect.addEventListener("change", () => {
@@ -414,7 +412,6 @@
       console.warn("The language preference could not be saved.", error);
     }
     render();
-    if (!lightbox.hidden) showPhoto();
   });
 
   menuToggle.addEventListener("click", () => {
@@ -427,9 +424,33 @@
     if (event.target.closest("a")) closeMenu();
   });
 
-  window.addEventListener("hashchange", () => {
+  window.addEventListener("popstate", () => {
     render();
     window.scrollTo({ top: 0, behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+  });
+
+  document.addEventListener("click", (event) => {
+    const link = event.target.closest("a[href]");
+    if (!link || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+
+    if (link.getAttribute("href") === "#main") {
+      event.preventDefault();
+      document.querySelector("#main").focus();
+      return;
+    }
+    if (link.target === "_blank" || link.origin !== window.location.origin) return;
+
+    const knownRoutes = ["", "home", "about", "internship", "journal", "learning", "contact"];
+    const localLink = isLocalFile && (link.pathname === localIndexPath || link.pathname === localDirectoryPath);
+    const routePath = localLink
+      ? new URLSearchParams(link.search).get("route") || ""
+      : link.pathname.startsWith(projectBase)
+        ? link.pathname.slice(projectBase.length).replace(/^\/+|\/+$/g, "")
+        : "";
+    if (!knownRoutes.includes(routePath) && !routePath.startsWith("journal/")) return;
+
+    event.preventDefault();
+    navigateRoute(routePath || "home");
   });
 
   app.addEventListener("input", (event) => {
@@ -438,45 +459,5 @@
   app.addEventListener("change", (event) => {
     if (event.target.matches("#category-filter")) updateJournalResults();
   });
-  app.addEventListener("click", (event) => {
-    const photoButton = event.target.closest("[data-photo-index]");
-    if (photoButton) openPhoto(Number(photoButton.dataset.photoIndex), photoButton);
-  });
-
-  lightbox.querySelector(".lightbox-close").addEventListener("click", closeLightbox);
-  lightbox.querySelector(".lightbox-prev").addEventListener("click", () => changePhoto(-1));
-  lightbox.querySelector(".lightbox-next").addEventListener("click", () => changePhoto(1));
-  lightbox.addEventListener("click", (event) => {
-    if (event.target === lightbox) closeLightbox();
-  });
-  document.addEventListener("keydown", (event) => {
-    if (lightbox.hidden) return;
-    if (event.key === "Escape") closeLightbox();
-    if (event.key === "ArrowLeft") changePhoto(-1);
-    if (event.key === "ArrowRight") changePhoto(1);
-    if (event.key === "Tab") {
-      const focusable = [...lightbox.querySelectorAll("button")];
-      const first = focusable[0];
-      const last = focusable[focusable.length - 1];
-      if (event.shiftKey && document.activeElement === first) {
-        event.preventDefault();
-        last.focus();
-      } else if (!event.shiftKey && document.activeElement === last) {
-        event.preventDefault();
-        first.focus();
-      }
-    }
-  });
-  let touchStartX = null;
-  lightbox.addEventListener("touchstart", (event) => {
-    touchStartX = event.changedTouches[0].clientX;
-  }, { passive: true });
-  lightbox.addEventListener("touchend", (event) => {
-    if (touchStartX === null) return;
-    const delta = event.changedTouches[0].clientX - touchStartX;
-    if (Math.abs(delta) > 45) changePhoto(delta > 0 ? -1 : 1);
-    touchStartX = null;
-  }, { passive: true });
-
   render();
 })();
